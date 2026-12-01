@@ -3,7 +3,7 @@ name: Saeedeh Hashemi
 template: people-single
 picture: people/Saeedeh_Hashemi.jpeg
 position: Master Student
-active: yes
+active: no
 groups: diag, pathology
 default_group: pathology
 email: Saeedeh.Hashemi@radboudumc.nl
