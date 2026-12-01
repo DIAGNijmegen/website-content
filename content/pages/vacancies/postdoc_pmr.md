@@ -50,7 +50,7 @@ Experience with quantitative imaging biomarkers, radiology, clinical AI validati
 * Employment conditions according to Radboudumc regulations 
 
 ## Organization
-You will work within the Diagnostic Image Analysis Group (DIAG). DIAG is a multi-department research group in Radboudumc. This position will be embedded at the Imaging department of Radboudumc. DIAG is internationally recognized for research in artificial intelligence for medical image analysis and consists of a large multidisciplinary team of researchers, engineers and clinicians. You will be supervised by Colin Jacobs, will work closely with the research groups of [member/colin-jacobs] and [member/alessa-hering], and will have close interaction with the PMR consortium partners.
+You will work within the Diagnostic Image Analysis Group (DIAG). DIAG is a multi-department research group in Radboudumc. This position will be embedded at the Imaging department of Radboudumc. DIAG is internationally recognized for research in artificial intelligence for medical image analysis and consists of a large multidisciplinary team of researchers, engineers and clinicians. You will be supervised by [member/colin-jacobs], will work closely with the research groups of [member/colin-jacobs] and [member/alessa-hering], and will have close interaction with the PMR consortium partners.
 
 ## Information
 For more information or questions, please contact [member/colin-jacobs] by e-mail.
