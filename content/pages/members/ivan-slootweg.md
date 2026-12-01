@@ -1,7 +1,7 @@
 title: Ivan Slootweg
 name: Ivan Slootweg
 template: people-single
-picture: people/Ivan_Slootweg.jpg
+picture: people/Ivan_Slootweg.jpeg
 position: PhD Candidate
 active: yes
 groups: diag, pathology
