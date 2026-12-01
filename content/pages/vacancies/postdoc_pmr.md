@@ -56,4 +56,4 @@ You will work within the Diagnostic Image Analysis Group (DIAG). DIAG is a multi
 For more information or questions, please contact [member/colin-jacobs] by e-mail.
 
 ## How To Apply  
-Please apply [here](https://emp.jobylon.com/jobs/400659-radboudumc-postdoc-ai-for-thoracic-imaging-and-precision-medicine-in-radiology/). Please submit a motivation letter, curriculum vitae, publication list, links to relevant software projects or code repositories, and contact information for references.
+Please apply [here](https://www.werkenbijradboudumc.nl/vacatures/postdoc-ai-for-thoracic-imaging-and-precision-medicine-in-radiology-nijmegen-400659). Please submit a motivation letter, curriculum vitae, publication list, links to relevant software projects or code repositories, and contact information for references.
