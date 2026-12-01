@@ -1,7 +1,7 @@
 title: Dré Peeters
 name: Dré Peeters
 template: people-single
-picture: people/default_member_image.jpg
+picture: people/Dre_Peeters.jpg
 position: AI Platform Manager
 active: yes
 groups: rtc, diag
