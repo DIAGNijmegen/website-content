@@ -1,7 +1,7 @@
 {% if BANNER %}
-<div class="alert alert-info text-center mb-0 mt-3 mt-md-0 rounded-0" role="alert">
+<div class="site-banner">
     {% if BANNER.url %}
-        <a href="{{ BANNER.url }}" class="alert-link" target="_blank" rel="noopener">{{ BANNER.text }}</a>
+        <a href="{{ BANNER.url }}" target="_blank" rel="noopener">{{ BANNER.text }}</a>
     {% else %}
         {{ BANNER.text }}
     {% endif %}

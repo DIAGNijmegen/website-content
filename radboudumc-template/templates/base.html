@@ -75,6 +75,14 @@
                     /* no above the fold css for {{ page_name}} */
                 {% endif %}
         {% endif %}
+
+        {% if BANNER %}
+        /* site-wide banner (only when BANNER is set in pelicanconf.py) */
+        .site-banner{display:flex;align-items:center;justify-content:center;height:6rem;padding:0 1rem;text-align:center;font-size:1.25rem;background:#d1ecf1;color:#0c5460;border-bottom:1px solid #bee5eb}
+        .site-banner a{color:#062c33;font-weight:700;text-decoration:underline}
+        main.has-banner{padding-top:calc(40px + 6rem)}
+        @media (min-width:768px){main.has-banner{padding-top:calc(80px + 6rem)}}
+        {% endif %}
     </style>
 
     <!-- Async load css -->
@@ -115,8 +123,7 @@
     {% include "blocks/svg-definitions.html" %}
     {% include "blocks/nav-top.html" %}
 
-    <main role="main" class="content {% if page and page.template == 'home' %}content-home{%endif%}">
-        {% include "blocks/banner.html" %}
+    <main role="main" class="content {% if page and page.template == 'home' %}content-home{%endif%}{% if BANNER %} has-banner{% endif %}">
         {% block content %}
         {% endblock %}
     </main>
