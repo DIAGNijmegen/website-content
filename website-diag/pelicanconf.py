@@ -19,6 +19,10 @@ SITENAME = "Diagnostic Image Analysis Group"
 SITENAME_SHORT = "DIAG"
 SITE_REPO = "website-diag"
 SITE_GROUP = "diag"
+BANNER = {
+    "text": "It's almost Christmas!",
+    "url": "https://yourchristmascountdown.com/",
+}
 
 # Home page, layout and social settings
 SITELEAD = "The Diagnostic Image Analysis Group is part of the Departments of Imaging, Pathology, Radiation Oncology, Cardiology, and Neurology of Radboud University Medical Center. We develop computer algorithms to interpret and process medical images."

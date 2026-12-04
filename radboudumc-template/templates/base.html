@@ -116,6 +116,7 @@
     {% include "blocks/nav-top.html" %}
 
     <main role="main" class="content {% if page and page.template == 'home' %}content-home{%endif%}">
+        {% include "blocks/banner.html" %}
         {% block content %}
         {% endblock %}
     </main>
