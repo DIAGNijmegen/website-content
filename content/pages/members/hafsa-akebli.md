@@ -1,7 +1,7 @@
 title: Hafsa Akebli
 name: Hafsa Akebli
 template: people-single
-picture: people/Hafsa_Akebli.jpeg
+picture: people/default_member_image.jpg
 position: Visiting Researcher
 active: no
 groups: diag, pathology

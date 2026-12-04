@@ -1,7 +1,7 @@
 title: Thijmen van de Crommert
 name: Thijmen van de Crommert
 template: people-single
-picture: people/Thijmen_van_de_Crommert.jpg
+picture: people/default_member_image.jpg
 position: Bachelor Student
 active: no
 groups: diag, pathology

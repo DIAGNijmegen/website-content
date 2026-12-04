@@ -2,7 +2,7 @@ title: Bogdan Ioanitescu
 name: Bogdan Ioanitescu
 pub_name: Bogdan Ioanitescu
 template: people-single
-picture: people/Bogdan_Ioanitescu.png
+picture: people/default_member_image.jpg
 position: Master Student
 active: no
 groups: diag

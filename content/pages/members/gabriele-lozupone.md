@@ -1,7 +1,7 @@
 title: Gabriele Lozupone
 name: Gabriele Lozupone
 template: people-single
-picture: people/Gabriele_Lozupone.png
+picture: people/default_member_image.jpg
 position: Visiting Researcher
 active: no
 groups: diag

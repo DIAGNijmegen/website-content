@@ -1,7 +1,7 @@
 title: Saeedeh Hashemi
 name: Saeedeh Hashemi
 template: people-single
-picture: people/Saeedeh_Hashemi.jpeg
+picture: people/default_member_image.jpg
 position: Master Student
 active: no
 groups: diag, pathology

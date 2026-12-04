@@ -1,7 +1,7 @@
 title: Floor van Leeuwen
 name: Floor van Leeuwen
 template: people-single
-picture: people/Floor_van_Leeuwen.jpg
+picture: people/default_member_image.jpg
 position: Student assistant
 active: no
 groups: diag

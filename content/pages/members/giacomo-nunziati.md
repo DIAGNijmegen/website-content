@@ -1,7 +1,7 @@
 title: Giacomo Nunziati
 name: Giacomo Nunziati
 template: people-single
-picture: people/Giacomo_Nunziati.jpg
+picture: people/default_member_image.jpg
 position: Visiting Researcher
 active: no
 groups: diag
