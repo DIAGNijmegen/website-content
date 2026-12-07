@@ -10,6 +10,6 @@ This grant supports her project 'From Algorithm to Clinical Utility: Generating 
 
 Within the Computational Pathology Living Lab at Radboudumc, the project will prospectively evaluate in-house developed AI algorithms in routine clinical practice, focusing on their clinical value, impact on diagnostic workflows, pathologist adoption, and the potential to reduce unnecessary supplementary testing. 
  
-We are very grateful to the DPA for supporting this research and excited about this opportunity to generate real-world evidence that helps bring AI from algorithm development into meaningful clinical practice.
+Frédérique is very grateful to the DPA for supporting this research and excited about this opportunity to generate real-world evidence that helps bring AI from algorithm development into meaningful clinical practice.
  
 Read more about the award [on the DPA website](https://digitalpathologyassociation.org/research-grant-recipients).
