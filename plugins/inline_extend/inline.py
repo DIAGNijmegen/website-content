@@ -13,6 +13,7 @@ group_websites = {
     "rse": "https://rse.diagnijmegen.nl",
     "rtc": "https://rtc.diagnijmegen.nl",
     "diag": "https://www.diagnijmegen.nl",
+    "cair": "https://astounding-pothos-6d97f6.netlify.app",
 }
 
 # Matches: [member/wouter-bulten, group: pathology]
@@ -55,7 +56,7 @@ content_varnames = {
 
 def create_gc_card(info):
     a = f"""
-        <div class="col-md-4"> 
+        <div class="col-md-4">
         <div class="card image-card lazyload">
 
             <a href="{info['url']}">
@@ -76,7 +77,7 @@ def create_gc_card(info):
 
 def create_gc_card_not_found(identifier, slug):
     a = f"""
-        <div class="col-md-4"> 
+        <div class="col-md-4">
         <div class="card image-card lazyload">
             <h1> Content not found </h1>
             <p> {slug} was not found in the public {identifier} on grand challenge </p>
@@ -104,7 +105,7 @@ def query_gc_api(identifier, slug):
         print('requests version:', requests.__version__)
         print(e)
         return create_gc_card_not_found(identifier, slug)
-   
+
     try:
         return create_gc_card(info['results'][0])
     except Exception as e:
@@ -140,10 +141,10 @@ def parse_content_tag(text, context):
 
         if site_group and "BIB_ITEMS" in context and identifier.lower() in context["BIB_ITEMS"]:
             return f'<a href="{site_group}/publications/{identifier.lower()}">{context["BIB_ITEMS"][identifier.lower()]["title"]}</a>'
-        else: 
+        else:
             print(f'publication {identifier} not found in {site_group}')
             return identifier
-    
+
     # Retrieve data from the Pelican context
     data = context[content_varnames[type]]
 

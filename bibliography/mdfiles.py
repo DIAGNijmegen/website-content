@@ -6,7 +6,7 @@ MD files
 
 """
 
-diag_bib = ['diag', 'pathology']
+diag_bib = ['cair', 'pathology']
 cara_bib = ['cara-lab']
 
 def save_md_file(output_path, md_content):
@@ -25,7 +25,7 @@ def create_group_md_files(_bib_items, bib_items_per_group_per_date, rest_year=20
         md_content = {}
         md_content['main_title'] = 'main_title: Publications'
         md_content['template'] = 'template: publications'
-        
+
         dir_name = os.path.join(f'./website-{group}/content/pages/publications/')
         if not os.path.exists(dir_name):
             os.mkdir(dir_name)
@@ -49,29 +49,29 @@ def create_group_md_files(_bib_items, bib_items_per_group_per_date, rest_year=20
             md_file_name = os.path.join(f'./website-{group}/content/pages/publications/{rest_year}-and-before.md')
             save_md_file(md_file_name, '\n'.join(md_content.values()))
 
-             # all 
+             # all
             md_content['title'] = 'title: Publications'
             md_file_name = os.path.join(f'./website-{group}/content/pages/publications.md')
             save_md_file(md_file_name, '\n'.join(md_content.values()))
-            
+
             md_content['title'] = 'title: All Years'
             md_file_name = os.path.join(f'./website-{group}/content/pages/publications/all-years.md')
             save_md_file(md_file_name, '\n'.join(md_content.values()))
 
             md_content['title'] = 'title: Most cited'
             gs_bib_items = [item for item in all_bib_items if 'gscites' in _bib_items[item]]
-            gs_bib_items = sorted(gs_bib_items, key = lambda i: int(_bib_items[i]['gscites']),reverse=True) 
+            gs_bib_items = sorted(gs_bib_items, key = lambda i: int(_bib_items[i]['gscites']),reverse=True)
             md_content['bibkeys'] = f"bibkeys: {','.join(gs_bib_items[:100])}"
             md_file_name = os.path.join(f'./website-{group}/content/pages/publications/most-cited.md')
             save_md_file(md_file_name, '\n'.join(md_content.values()))
-    
+
 
 def create_author_md_files(bibfile, bib_items_per_author_per_date, list_researchers, rest_year=2012):
     '''
-    Creates md file for every author in: './content/pages/publications/' 
+    Creates md file for every author in: './content/pages/publications/'
     '''
     for name, bib_keys_per_date in bib_items_per_author_per_date.items():
-        
+
         all_bib_keys = []
         rest_bib_keys = []
         md_content = {}
@@ -81,16 +81,16 @@ def create_author_md_files(bibfile, bib_items_per_author_per_date, list_research
         md_content['author_name'] = 'author_name: ' + list_researchers[name][3]
         groups = list_researchers[name][1]
         md_content['groups'] = 'groups: ' + ','.join(groups)
- 
+
         for group in groups:
-            if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'diag'):
+            if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'cair'):
                 dir_name = os.path.join(f'./website-{group}/content/pages/publications/',  name.lower())
                 print(dir_name)
                 if not os.path.exists(dir_name):
                     os.makedirs(dir_name, exist_ok=True)
 
                 for year, bib_keys in bib_keys_per_date.items():
-                    
+
                     if not isinstance(year, int):
                         continue
                     all_bib_keys.extend(bib_keys)
@@ -101,16 +101,16 @@ def create_author_md_files(bibfile, bib_items_per_author_per_date, list_research
                         md_content['title'] = f'title: {str(year)}'
                         md_file_name = os.path.join(dir_name, str(year) + '.md')
                         save_md_file(md_file_name, '\n'.join(md_content.values()))
-                    
+
                 if rest_bib_keys:
                     md_content['title'] =f'title: {rest_year} and before'
                     md_file_name = os.path.join(dir_name, f'{rest_year}-and-before.md')
                     save_md_file(md_file_name, '\n'.join(md_content.values()))
-                
+
                 md_content['title'] = 'title: Publications of ' + list_researchers[name][3]
                 md_file_name = dir_name + '.md'
                 save_md_file(md_file_name, '\n'.join(md_content.values()))
-                
+
                 md_content['title'] = 'title: All Years'
                 md_file_name = os.path.join(dir_name, 'all-years.md')
                 save_md_file(md_file_name, '\n'.join(md_content.values()))
@@ -138,7 +138,7 @@ def create_publication_md(bibfile, bib_items, bib_items_per_author_per_date, lis
                     if bib_key == bkey:
                         diag_authors.append(name)
                         for group in list_researchers[name][1]:
-                            if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'diag'):
+                            if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'cair'):
                                 groups.add(group)
 
                         md_string = 'title: ' + bib_item['title'] + '\n'
@@ -167,7 +167,7 @@ def create_publication_md(bibfile, bib_items, bib_items_per_author_per_date, lis
                         else:
                             md_string += 'template: publication\n'
                             md_string += 'diag_authors: ' + \
-                                ','.join(diag_authors) + '\n'   
+                                ','.join(diag_authors) + '\n'
                             md_string += 'journal: NA \n' if 'journal' not in bib_item else 'journal: ' + \
                                 bib_item['journal'] + '\n'
 

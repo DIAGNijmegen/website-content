@@ -18,7 +18,7 @@ AUTHOR = "WebteamCAIR"
 SITENAME = "Center for AI Research in Medicine"
 SITENAME_SHORT = "CAIR"
 SITE_REPO = "website-diag"
-SITE_GROUP = "diag"
+SITE_GROUP = "cair"
 # BANNER = {
 #     "text": "It's almost Christmas!",
 #     "url": "https://yourchristmascountdown.com/",
@@ -62,12 +62,12 @@ NAV_SECTIONS = [
         "icon_mobile": "folder",
         "text_class": "d-lg-block",
     },
-    {
-        "name": "Publications",
-        "url": f"publications/{PUBLICATIONSYEAR}",
-        "icon_mobile": "file-text-o",
-        "text_class": "d-lg-block",
-    },
+#    {
+#        "name": "Publications",
+#        "url": f"publications/{PUBLICATIONSYEAR}",
+#        "icon_mobile": "file-text-o",
+#        "text_class": "d-lg-block",
+#    },
     {
         "name": "Thesis Gallery",
         "url": "thesis-gallery",
@@ -88,9 +88,6 @@ NAV_SECTIONS = [
     },
 ]
 ARTICLE_EXCLUDES = ['templates']
-TEMPLATE_PAGES = {
-    'templates/list_previous.html': 'list_previous.html',
-}
 # What sections to show on homepage (current options that you customizable: {section_name: custom_name})
 HOME_SECTIONS = {"News": "News", "Vacancies": "Vacancies"}
 

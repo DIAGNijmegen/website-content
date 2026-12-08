@@ -106,7 +106,7 @@ def sort_bib_keys_group(author_bib_keys, bib_items, list_researchers, bibfile):
 
     # compute all years per group
     for group in groups:
-        if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'diag'):
+        if (group == 'cara-lab' and bibfile == 'cara') or (group != 'cara-lab' and bibfile == 'cair'):
             group_keys_sorted = sorted(
                 group_keys[group],
                 key=lambda item: bib_items[item]["pmidnumber"],
@@ -141,7 +141,7 @@ def parse_bib_file():
     print("parsing bib file...")
     bib_items = parse_bibtex_file("./content/{}.bib".format(sys.argv[1]), "./content/fullstrings.bib")
 
-    print("retreiving list of diag members")
+    print("retreiving list of cair members")
     list_researchers = get_list_researchers("./content/pages/members/")
     print("mapping bib keys to authors")
     author_bib_keys = get_publications_by_author(bib_items, list_researchers)
