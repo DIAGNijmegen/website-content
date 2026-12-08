@@ -62,12 +62,12 @@ NAV_SECTIONS = [
         "icon_mobile": "folder",
         "text_class": "d-lg-block",
     },
-#    {
-#        "name": "Publications",
-#        "url": f"publications/{PUBLICATIONSYEAR}",
-#        "icon_mobile": "file-text-o",
-#        "text_class": "d-lg-block",
-#    },
+    {
+        "name": "Publications",
+        "url": f"publications/{PUBLICATIONSYEAR}",
+        "icon_mobile": "file-text-o",
+        "text_class": "d-lg-block",
+    },
     {
         "name": "Thesis Gallery",
         "url": "thesis-gallery",
