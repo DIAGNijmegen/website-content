@@ -42,7 +42,7 @@ jobs:
 
   images:
     needs: theses
-    if: github.ref == 'refs/heads/dev'
+    if: github.ref == 'refs/heads/dev' || github.ref == 'refs/heads/website_cair'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

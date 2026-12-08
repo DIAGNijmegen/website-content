@@ -15,7 +15,7 @@ jobs:
 
   deploy:
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/dev'
+    if: github.ref == 'refs/heads/website_cair'
 
     strategy:
       matrix:
