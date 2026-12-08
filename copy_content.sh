@@ -15,13 +15,13 @@ if [ "$WEBSITE" = "website-cara-lab" ]; then
   cp content/authorkeys_cara.json $WEBSITE/content/authorkeys_cara.json
   cp content/groupkeys_cara.json $WEBSITE/content/groupkeys_cara.json
 else
-  cp content/bibitems_diag.json $WEBSITE/content/bibitems_diag.json
-  cp content/authorkeys_diag.json $WEBSITE/content/authorkeys_diag.json
-  cp content/groupkeys_diag.json $WEBSITE/content/groupkeys_diag.json
+  cp content/bibitems_diag.json $WEBSITE/content/bibitems_cair.json
+  cp content/authorkeys_diag.json $WEBSITE/content/authorkeys_cair.json
+  cp content/groupkeys_diag.json $WEBSITE/content/groupkeys_cair.json
 fi
 
 # Copy images when deploying locally (for development)
-# Do not overwrite existing images to save time 
+# Do not overwrite existing images to save time
 if [ "$LOCAL" = "1" ]; then
   if [ -d $WEBSITE/output/images ]; then
     mv $WEBSITE/output/images $WEBSITE/temp_dir

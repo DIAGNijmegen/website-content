@@ -20,9 +20,9 @@ def load_json2dict(json_path):
 
 def load_bibkeys(generator):
 
-    bibitems = load_json2dict('./content/bibitems_diag.json')
-    author_keys = load_json2dict('./content/authorkeys_diag.json')
-    group_keys = load_json2dict('./content/groupkeys_diag.json')
+    bibitems = load_json2dict('./content/bibitems_cair.json')
+    author_keys = load_json2dict('./content/authorkeys_cair.json')
+    group_keys = load_json2dict('./content/groupkeys_cair.json')
 
     bibitems_cara = load_json2dict('./content/bibitems_cara.json')
     author_keys_cara = load_json2dict('./content/authorkeys_cara.json')
