@@ -11,7 +11,7 @@ sys.path.append(os.curdir)
 from pelicanconf import *
 
 # TODO: replace with https://cairnijmegen.nl
-SITEURL = 'https://www.diagnijmegen.nl' #'for master: https://www.diagnijmegen.nl' for dev: https://diagnijmegen-dev.netlify.app
+SITEURL = 'https://astounding-pothos-6d97f6.netlify.app' 
 IMGURL =  'https://assets.diagnijmegen.nl'
 RELATIVE_URLS = False
 
