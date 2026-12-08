@@ -1,4 +1,4 @@
-name: Build and Deploy (Dev)
+name: Build and Deploy (CAIR Dev)
 on:
   workflow_dispatch:
   push:
