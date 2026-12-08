@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/uls23.png
 template: project-single
-groups: diag
+groups: cair
 people: Max de Grauw, Bram van Ginneken, Alessa Hering
 description: Building and Evaluating Universal Lesion Segmentation Models for Computed Tomography
 bibkeys: Grau22a, Grau22b

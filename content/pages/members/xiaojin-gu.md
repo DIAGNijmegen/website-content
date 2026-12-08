@@ -4,8 +4,8 @@ template: people-single
 picture: people/Xiaojin_Gu.jpg
 position: PhD Candidate
 active: yes
-groups: diag, cara-lab
-default_group: diag
+groups: cair, cara-lab
+default_group: cair
 email: x.gu@amsterdamumc.nl
 office: Route 616, CARA Lab
 linkedin: https://www.linkedin.com/in/xiaojin-gu-8b475243/

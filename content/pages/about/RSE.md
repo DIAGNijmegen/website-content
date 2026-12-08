@@ -1,7 +1,7 @@
 title: The RSE Team
 picture: general/ApplicationsOfDeepLearning.png
 category: about
-groups: diag
+groups: cair
 section: research_support
 external_url: https://rse.diagnijmegen.nl/
 show_in_overview: true

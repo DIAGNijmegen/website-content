@@ -4,8 +4,8 @@ template: people-single
 picture: people/Jorim_van_der_Ster.png
 position: Junior Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: jorim.vanderster@radboudumc.nl
 office: Route 767
 type: postdoc

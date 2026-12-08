@@ -2,11 +2,11 @@ title:
 name: Kevin Gerritsen
 template: people-single 
 picture: people/Kevin_Gerritsen.jpeg
-groups: diag, cara-lab 
+groups: cair, cara-lab 
 position: MSc Student, MSc Student
 type: student, student
 active: yes
-default_group: diag 
+default_group: cair 
 office: Route 616, CARA Lab
 email: Kevin.Gerritsen@radboudumc.nl
 check_staff: Jos Thannhauser

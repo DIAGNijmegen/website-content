@@ -4,7 +4,7 @@ template: people-single
 picture: people/Francesco_Ciompi.jpg
 position: Associate Professor
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: francesco.ciompi@radboudumc.nl
 office: Route 812, Room 2.18

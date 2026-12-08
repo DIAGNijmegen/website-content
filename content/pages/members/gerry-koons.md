@@ -4,7 +4,7 @@ template: people-single
 picture: people/Gerry-Koons.jpg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: gerry.koons@radboudumc.nl
 office: Route 812

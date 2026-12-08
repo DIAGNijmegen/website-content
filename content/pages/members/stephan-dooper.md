@@ -4,7 +4,7 @@ template: people-single
 picture: people/Stephan_Dooper.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: stephan.dooper@radboudumc.nl
 office: Route 812, room 2.39

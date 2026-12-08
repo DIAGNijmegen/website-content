@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: RTC AI
 active: no
-groups: diag, rtc
+groups: cair, rtc
 default_group: rtc
 email: ajay.patel@radboudumc.nl
 office: Route 767, Room 27

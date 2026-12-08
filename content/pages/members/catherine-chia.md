@@ -4,7 +4,7 @@ template: people-single
 picture: people/Catherine_Chia.png
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Catherine.Chia@radboudumc.nl
 office: 

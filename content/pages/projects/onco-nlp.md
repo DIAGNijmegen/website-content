@@ -3,8 +3,8 @@ title_long: Natural language processing of radiology reports for lesion detectio
 finished: false (change to 'true' to move the project from Current projects to Finished Projects)
 picture: vacancies/NLP_lesion_detection.png
 template: project-single
-groups: ai-for-health, diag 
-default_group: diag
+groups: ai-for-health,cair 
+default_group: cair
 people: Koen Dercksen, Max de Grauw, Bram van Ginneken, Manuela Bergau
 description: Develop a method to automatically find statements in radiology reports on presence, size and type of lesions in CT scans. 
 type: student

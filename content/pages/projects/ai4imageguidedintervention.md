@@ -4,7 +4,7 @@ finished:false
 type: general 
 picture: projects/AI4ImageGuidedIntervention.png
 template: project-single 
-groups: diag
+groups: cair
 people: Patrick Brand, Henkjan Huisman, Bram van Ginneken
 description: Research towards real-time AI driven modeling of MRI for image guided interventions.
 bibkeys:

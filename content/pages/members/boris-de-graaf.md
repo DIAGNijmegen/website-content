@@ -4,7 +4,7 @@ template: people-single
 picture: people/Boris_de_Graaf.png
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Boris.deGraaf@radboudumc.nl
 office: 

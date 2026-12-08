@@ -4,7 +4,7 @@ template: people-single
 picture: people/Nefise_Uysal.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: nefise.uysal@radboudumc.nl
 office: Route, Room 

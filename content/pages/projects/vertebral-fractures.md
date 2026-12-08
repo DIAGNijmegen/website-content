@@ -1,5 +1,5 @@
 title: Detecting and characterizing vertebral fractures in CT scans
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/msc-vertebral-fractures.jpg

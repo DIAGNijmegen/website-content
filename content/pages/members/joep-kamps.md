@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Data Manager
 active: no
-groups: diag, rse
-default_group: diag
+groups: cair, rse
+default_group: cair
 email:  joep.kamps@radboudumc.nl
 office: Route 767, Room 25
 type: tech

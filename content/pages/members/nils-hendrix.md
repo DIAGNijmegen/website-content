@@ -4,8 +4,8 @@ template: people-single
 picture: people/Nils_Hendrix.jpg
 position: Postdoctoral Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: nils.hendrix@radboudumc.nl
 office: 
 telephone:

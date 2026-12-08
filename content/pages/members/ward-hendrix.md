@@ -4,7 +4,7 @@ template: people-single
 picture: people/Ward_Hendrix.jpg
 position: Research Scientist RTC AI
 active: yes
-groups: rtc, diag
+groups: rtc,cair
 default_group: rtc
 email: ward.hendrix@radboudumc.nl
 office: Route 768, Room 2.27

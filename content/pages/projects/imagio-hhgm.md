@@ -4,7 +4,7 @@ finished: false
 type: general
 description: AI algorithms to aid rapid on-site lung tumor assessment via label-free higher harmonic generation microscopy.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Siem de Jong, Francesco Ciompi, Roel Verhoeven, Erik van der Heijden, Marloes Groot, Annick van der Kroef
 bibkeys: Jong24, Jong25

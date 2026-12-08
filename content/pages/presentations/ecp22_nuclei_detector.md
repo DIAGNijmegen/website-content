@@ -3,7 +3,7 @@ template: presentation-single
 picture: posters/ecp22_nuclei_detector.jpg
 arxiv:
 author_list: Leander van Eekelen, Enrico Munari, Luca Dulce Meesters, Gabriel Silva de Souza, Muradije Demirel-Andishmand, Daan Zegers, Monika Looijen-Salamon, Shoko Vos, Francesco Ciompi
-groups: pathology, diag
+groups: pathology,cair
 date: 2022-10-03
 
 Nuclei detection in histopathology images is an important prerequisite step of downstream research 

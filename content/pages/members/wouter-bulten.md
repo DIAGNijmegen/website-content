@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: wouter.bulten@radboudumc.nl
 office: Route 812, room 2.39

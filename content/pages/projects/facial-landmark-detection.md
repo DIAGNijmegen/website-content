@@ -1,5 +1,5 @@
 title: Automated landmark detection on lateral headplates for orthodontic diagnosis
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/facial-landmarks.png

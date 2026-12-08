@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Postdoctoral Researcher
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: witali.aswolinskiy@radboudumc.nl
 office: Route 812, Room 2.18

@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Bachelor Student
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Lotte.Schoneveld@radboudumc.nl
 office: 

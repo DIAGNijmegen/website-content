@@ -4,8 +4,8 @@ template: people-single
 picture: people/Pierandrea_Cancian.jpg
 position: PhD Candidate
 active: yes
-groups: diag, cara-lab
-default_group: diag
+groups: cair, cara-lab
+default_group: cair
 email: p.cancian@amsterdamumc.nl
 office: Route 616, CARA Lab
 scholar: https://scholar.google.it/citations?user=dstG_egAAAAJ&hl=en

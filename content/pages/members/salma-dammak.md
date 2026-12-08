@@ -5,7 +5,7 @@ template: people-single
 picture: people/Salma_Dammak.png
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: salma.dammak@radboudumc.nl
 office:  Route 812, room 2.39

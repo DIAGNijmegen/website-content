@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Master Student
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: y.cui2@student.vu.nl
 office: 

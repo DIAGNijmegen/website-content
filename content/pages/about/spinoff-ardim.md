@@ -1,7 +1,7 @@
 title: Ardim
 picture: about/ardim.png
 category: about
-groups: diag
+groups: cair
 section: spin_offs
 show_in_overview: true
 external_url: https://www.ardim.ai/

@@ -4,7 +4,7 @@ finished: false
 type: general
 description: The aim of COMMITMENT is to develop and validate deep learning methods for improving breast cancer treatment decision-making.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Francesco Ciompi, Jeroen van der Laak, Judith Grolleman, Carlijn Lems, Boris de Graaf, Fazael Ayatollahi, Frédérique Meeuwsen, Pedro Mateus
 

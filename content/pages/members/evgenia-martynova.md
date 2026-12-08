@@ -4,7 +4,7 @@ template: people-single
 picture: people/Evgenia_Martynova.png
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: evgenia.martynova@radboudumc.nl
 office:

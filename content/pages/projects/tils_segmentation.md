@@ -1,5 +1,5 @@
 title: Automated Quantification of Tumor-Infiltrating Lymphocytes
-groups: pathology, diag, ai-for-health
+groups: pathology,cair, ai-for-health
 finished: true 
 type: student
 picture: projects/nucls.jpg

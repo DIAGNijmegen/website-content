@@ -4,8 +4,8 @@ finished: false
 type: general
 picture: projects/oncology.jpg
 template: research-single
-groups: diag
-position_group: diag
+groups: cair
+position_group: cair
 people: Alessa Hering, Mathias Prokop, Myrthe Buser, Max de Grauw, Luc Builtjes, Lena Philipp, Sarah de Boer, Hartmut Häntze, Xuan Loc Pham, Rianne Weber, Niels Rocholl, Jan Tagscherer, Pascual Tejero Cervera, Tommaso Russo, Paul Zimmer, Lennard Chung
 description: Oncology patients receive many CT scans and reporting those scans is time-consuming and difficult. We develop tools to speed up and improve this process.
 projects: comfort, uls, totalreg, oncofuture, utdi, pmr

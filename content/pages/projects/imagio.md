@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/imagio-logo.png
 template: project-single
-groups: diag
+groups: cair
 people: Lars Leijten, Roel Verhoeven, Erik van der Heijden, Erik Aarntzen, Colin Jacobs
 description: IMAGIO will leverage Interventional Oncology in the clinical setting to improve the cancer survival outcomes, through minimally invasive, efficient, and affordable care pathways for three disease states: liver cancer, lung cancer and sarcoma.
 bibkeys: Leij26

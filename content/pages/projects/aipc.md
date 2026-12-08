@@ -1,5 +1,5 @@
 title: AI-based Diagnostic Decision Making in Primary Care
-groups: diag, ai-for-health
+groups: cair, ai-for-health
 finished: false
 type: general
 picture: projects/AIPC_Project.jpg

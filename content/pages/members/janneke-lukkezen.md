@@ -4,8 +4,8 @@ template: people-single
 picture: people/Janneke_Lukkezen.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: janneke.lukkezen@radboudumc.nl
 office: 
 telephone:

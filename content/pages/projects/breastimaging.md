@@ -2,7 +2,7 @@ title: Breast image analysis
 finished: false
 type: general
 template: project-single
-groups: diag
+groups: cair
 picture: projects/mammo.jpg
 bibkeys: Mori20, Ayat20, Sech20
 people: Jonas Teuwen, Ritse Mann, Riccardo Samperna, Nikita Moriakov, Nico Karssemeijer

@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/TotalReg_img.png
 template: project-single
-groups: diag
+groups: cair
 people: Xuan Loc Pham, Alessa Hering
 description: A foundation model for CT image registration
 bibkeys: 

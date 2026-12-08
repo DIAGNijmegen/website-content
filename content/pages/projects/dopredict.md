@@ -4,7 +4,7 @@ finished: false
 type: general
 description: AI-based analysis of the effect of drugs on cultured biopsies of patients with lung cancer or fibrotic lung disease using 3D+T label-free HHG microscopy.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Evgenia Martynova, Francesco Ciompi, Naomi Duits, Marloes Groot, Jan Willem Duitman, Annemiek Dijkhuis
 bibkeys:

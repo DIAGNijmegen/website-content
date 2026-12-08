@@ -4,7 +4,7 @@ template: people-single
 picture: people/Mika_Klepper.png
 position: Research Scientist RTC AI
 active: yes
-groups: rtc, diag
+groups: rtc,cair
 default_group: rtc
 email: Mika.Klepper@radboudumc.nl
 office: 

@@ -4,8 +4,8 @@ template: people-single
 picture: people/Henkjan_Huisman.jpg
 position: Professor
 active: yes
-groups: diag, rtc
-default_group: diag
+groups: cair, rtc
+default_group: cair
 email: henkjan.huisman@radboudumc.nl
 office: Route 767, Room 30
 type: faculty

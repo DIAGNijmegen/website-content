@@ -4,8 +4,8 @@ template: people-single
 picture: people/Balint_Kovacs.jpg
 position: Visiting Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: balint.kovacs@radboudumc.nl
 office: 
 type: student

@@ -1,5 +1,5 @@
 title: Detection of tumor and immune cells in PD-L1 stained histopathology lung cancer whole-slide images
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/pdl1-project.png

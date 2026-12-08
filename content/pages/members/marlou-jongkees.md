@@ -5,7 +5,7 @@ template: people-single
 picture: people/Marlou_Jongkees.jpg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: marlou.jongkees@radboudumc.nl
 type: postdoc

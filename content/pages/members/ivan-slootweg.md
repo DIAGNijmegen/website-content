@@ -4,7 +4,7 @@ template: people-single
 picture: people/Ivan_Slootweg.jpeg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Ivan.Slootweg@radboudumc.nl
 telephone:

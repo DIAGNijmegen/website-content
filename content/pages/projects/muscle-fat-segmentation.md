@@ -1,5 +1,5 @@
 title: Segmenting CT images for body composition assessment
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: projects/body-composition-3d.jpg

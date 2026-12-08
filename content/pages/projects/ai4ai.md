@@ -3,8 +3,8 @@ title_long: AI4AI: Artificial Intelligence for Accessible Medical Imaging
 finished: false
 picture: projects/AI4AI_logo.png
 template: project-single
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 people: Joel Jacob Tomson, Anindo Saha, Chris de Korte, Henkjan Huisman, Stan Noordman
 description: "AI4AI: Artificial Intelligence for Accessible Medical Imaging" is a Amsterdam UMC consortium, aimimg to alleviate medical imaging bottlenecks by developing artificial intelligence (AI) technologies.
 bibkeys:

@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: f.khoraminia@erasmusmc.nl
 scholar: https://scholar.google.com/citations?user=cB3Ls9UAAAAJ&hl=en&oi=ao

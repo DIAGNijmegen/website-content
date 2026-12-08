@@ -4,8 +4,8 @@ template: people-single
 picture: people/Jos_Thannhauser.jpg
 position: Assistant Professor, Lab Manager
 active: yes
-groups: diag, cara-lab
-default_group: diag
+groups: cair, cara-lab
+default_group: cair
 email: jos.thannhauser@radboudumc.nl
 office: Route 767, Room 31
 linkedin: https://www.linkedin.com/in/jos-thannhauser-99b4434a/

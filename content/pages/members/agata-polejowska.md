@@ -4,7 +4,7 @@ template: people-single
 picture: people/Agata_Polejowska.jpeg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Agata.Polejowska@radboudumc.nl
 office: 

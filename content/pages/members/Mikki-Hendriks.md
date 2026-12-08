@@ -4,8 +4,8 @@ template: people-single
 picture: people/Mikki_Hendriks.jpg
 position: Student assistant
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: mikki.hendriks@radboudumc.nl
 type: student-assistant
 linkedin: www.linkedin.com/in/mikki-hendriks-5aa179211

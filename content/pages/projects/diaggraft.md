@@ -3,7 +3,7 @@ title_long: Artificial intelligence for accurate, quantitative histological diag
 finished: false 
 type: general 
 template: project-single 
-groups: pathology, diag 
+groups: pathology,cair 
 default_group: pathology
 picture: projects/kidney_pas.png 
 people: Linda Studer, Dominique van Midden, Meyke Hermsen, Jeroen van der Laak, Luuk Hilbrands, Eric Steenbergen

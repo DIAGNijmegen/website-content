@@ -4,7 +4,7 @@ template: people-single
 picture: people/Sepideh_Bahri.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Sepideh.BahriHampa@radboudumc.nl
 office: 

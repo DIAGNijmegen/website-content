@@ -4,8 +4,8 @@ template: people-single
 picture: people/Yvette_van_de_Berg.JPEG
 position: Master Student
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Yvette.vandeBerg@radboudumc.nl
 office: 
 type: student

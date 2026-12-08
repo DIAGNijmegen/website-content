@@ -5,8 +5,8 @@ template: people-single
 picture: people/Joeran_Bosma.png
 position: PhD Candidate
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: joeran.bosma@radboudumc.nl
 office: 
 type: phd

@@ -2,8 +2,8 @@ title: Neuroimaging AI
 finished: true
 picture: projects/neuro.jpg
 template: research-single
-groups: diag
-position_group: diag
+groups: cair
+position_group: cair
 description: Artificial intelligence in neuroimaging
 projects: tbi, image-analysis-in-acute-stroke
 

@@ -4,8 +4,8 @@ template: people-single
 picture: people/Colin_Jacobs.jpg
 position: Associate Professor
 active: yes
-groups: diag, rtc
-default_group: diag
+groups: cair, rtc
+default_group: cair
 email: colin.jacobs@radboudumc.nl
 office: Route 767, Room 2.30
 telephone: +31 24 3614766

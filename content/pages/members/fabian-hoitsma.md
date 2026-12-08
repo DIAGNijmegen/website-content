@@ -4,8 +4,8 @@ template: people-single
 picture: people/Fabian_Hoitsma.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag 
+groups: cair
+default_group: cair 
 email: fabian.hoitsma@radboudumc.nl
 type: phd
 linkedin: https://www.linkedin.com/in/hoitsma/

@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 email: peter.bandi@radboudumc.nl
 office: Route 812, Room 2.39

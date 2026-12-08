@@ -4,8 +4,8 @@ template: people-single
 picture: people/Tiago_Coelho.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: tiago.coelho@radboudumc.nl
 office:
 type: phd

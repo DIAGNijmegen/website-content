@@ -4,8 +4,8 @@ template: people-single
 picture: people/Fennie_van_der_Graaf.png
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: fennie.vandergraaf@radboudumc.nl
 office: Route 767
 type: phd

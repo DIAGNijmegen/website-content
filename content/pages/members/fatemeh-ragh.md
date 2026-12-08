@@ -4,7 +4,7 @@ template: people-single
 picture: people/Fatemeh_Ragh.jpeg
 position: Master Student
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Fatemeh.Ragh@radboudumc.nl
 office: 

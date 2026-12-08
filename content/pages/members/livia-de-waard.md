@@ -4,8 +4,8 @@ template: people-single
 picture: people/Livia_de_Waard.png
 position: Master Student
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 type: student
 email: Livia.deWaard@radboudumc.nl
 check_staff: Colin Jacobs

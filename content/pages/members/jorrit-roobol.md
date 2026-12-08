@@ -2,11 +2,11 @@ title: Jorrit Roobol
 name: Jorrit Roobol
 template: people-single 
 picture: people/jorrit-roobol.png
-groups: diag, cara-lab 
+groups: cair, cara-lab 
 position: MSc Student, MSc Student
 type: student, student
 active: yes
-default_group: diag 
+default_group: cair 
 office: Route 616, CARA Lab
 email: jorrit.roobol@radboudumc.nl
 check_staff: Jos Thannhauser

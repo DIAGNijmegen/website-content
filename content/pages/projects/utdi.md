@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/UTDI.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Luc Builtjes, Alessa Hering
 description: Integrating unstructured radiology reports with image analysis using large language models
 bibkeys: Buil25, Buil24

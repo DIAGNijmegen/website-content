@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: matin.hosseinzadeh@radboudumc.nl
 Office: Route 767, Room 35
 Telephone: +31 24 3655792

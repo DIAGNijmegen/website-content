@@ -4,7 +4,7 @@ finished: false
 type: general
 description: The CHIMERA Challenge benchmarks multimodal AI
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: 
 ## Background

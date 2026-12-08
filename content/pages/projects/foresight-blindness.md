@@ -4,8 +4,8 @@ finished: true
 type: general
 picture: projects/Multimodal_retina.png
 template: project-single
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 people: Alessandro Ardu, Clarisa Sánchez
 description: The aim of this project is to automatically identify and extract imaging biomarkers using deep learning to predict progression of age-related macular degeneration.
 bibkeys: 

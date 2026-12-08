@@ -1,7 +1,7 @@
 title: Radboud Technology Center (RTC)
 picture: courses/Front_image2.png
 category: about
-groups: diag
+groups: cair
 section: research_support
 external_url: https://rtc.diagnijmegen.nl/
 show_in_overview: true

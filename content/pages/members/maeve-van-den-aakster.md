@@ -4,8 +4,8 @@ template: people-single
 picture: people/Maeve_van_den_Aakster.png
 position: Visiting Researcher
 active: yes
-groups: diag, pathology
-default_group: diag
+groups: cair, pathology
+default_group: cair
 type: student
 email: maeve.vandenaakster@radboudumc.nl
 linkedin: https://www.linkedin.com/in/maeve-van-den-aakster-8474753bb/

@@ -4,7 +4,7 @@ template: people-single
 picture: people/Marina_DAmato.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: marina.damato@radboudumc.nl
 office: 

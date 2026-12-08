@@ -4,8 +4,8 @@ template: people-single
 picture: people/Alonso_Cerrato_Nieto.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: alonso.cerratonieto@radboudumc.nl
 office: Route 767
 telephone:

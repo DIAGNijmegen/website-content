@@ -4,7 +4,7 @@ template: people-single
 picture: people/Laura_Galvez_Jimenez.jpeg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Laura.GalvezJimenez@radboudumc.nl
 office: Route 812, room 2.39

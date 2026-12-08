@@ -4,8 +4,8 @@ template: people-single
 picture: people/Jan_Tagscherer.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Jan.Tagscherer@radboudumc.nl
 office: 
 type: phd

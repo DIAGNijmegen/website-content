@@ -1,5 +1,5 @@
 title: Artifact detection in digitized histopathology images
-groups: pathology, diag, ai-for-health
+groups: pathology,cair, ai-for-health
 finished: true
 type: student
 picture: vacancies/pathology_artifact_detection_msc.png

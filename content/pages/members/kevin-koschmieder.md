@@ -4,8 +4,8 @@ template: people-single
 picture: people/Kevin_Koschmieder_bw.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: kevin.koschmieder@radboudumc.nl
 office: Route 767, Room 32
 type: phd

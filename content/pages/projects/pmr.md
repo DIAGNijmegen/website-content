@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/efro-pmr3.png
 template: project-single
-groups: diag
+groups: cair
 people: Colin Jacobs, Alessa Hering
 description: By automatically extracting imaging biomarkers from routine CT scans, PMR seeks to support earlier diagnosis, more personalized treatment decisions, and more efficient healthcare delivery.
 

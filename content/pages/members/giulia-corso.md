@@ -4,8 +4,8 @@ template: people-single
 picture: people/Giulia_Corso.jpg
 position: Visiting Researcher
 active: yes
-groups: diag, pathology
-default_group: diag
+groups: cair, pathology
+default_group: cair
 type: student
 email: giulia.corso@radboudumc.nl
 office:

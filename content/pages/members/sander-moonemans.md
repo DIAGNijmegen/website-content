@@ -4,8 +4,8 @@ template: people-single
 picture: people/Sander_Moonemans.png
 position: PhD Candidate
 active: yes
-groups: diag, pathology
-default_group: diag
+groups: cair, pathology
+default_group: cair
 type: phd
 email: sander.moonemans@gmail.com
 check_staff: Francesco Ciompi

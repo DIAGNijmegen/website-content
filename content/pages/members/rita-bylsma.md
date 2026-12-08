@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: System Administrator
 active: no
-groups: diag, rse, rtc
+groups: cair, rse, rtc
 default_group: rtc
 email: Rita.Bijlsma@radboudumc.nl
 linkedin: https://www.xing.com/profile/Rita_Bylsma

@@ -4,8 +4,8 @@ template: people-single
 picture: people/Ruben_vd_Waerden.jpg 
 position: PhD Candidate 
 active: yes 
-groups: diag, cara-lab
-default_group: diag 
+groups: cair, cara-lab
+default_group: cair 
 email: Ruben.vanderWaerden@radboudumc.nl 
 office: Route 616, CARA Lab 
 type: phd 

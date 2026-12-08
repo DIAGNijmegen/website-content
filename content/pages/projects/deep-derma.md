@@ -3,7 +3,7 @@ title_long: Deep Derma
 finished: false
 picture: projects/deep-derma-logo.png
 template: project-single
-groups: pathology, diag 
+groups: pathology,cair 
 default_group: pathology
 people: Ivan Slootweg, Daan Geijs, Avital Amir, Geert Litjens
 description: The aim of this project is to apply artificial intelligence to detect basal cell carcinoma. 

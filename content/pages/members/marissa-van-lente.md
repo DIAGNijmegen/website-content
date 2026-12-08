@@ -4,8 +4,8 @@ template: people-single
 picture: people/Marissa_van_Lente_v2.JPG
 position: PhD Candidate 
 active: yes 
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: marissa.vanlente@radboudumc.nl
 type: phd 
 linkedin: https://www.linkedin.com/in/marissa-van-lente-4b4464227/

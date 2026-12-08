@@ -4,7 +4,7 @@ finished: false
 type: general
 description: The CHIMERA Challenge benchmarks multimodal AI, integrating transcriptomics, pathology, and radiology to improve cancer recurrence prediction.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Catherine Chia, Robert Spaans, Tongjie Wang, Farbod Khoraminia, Khrystyna Faryna, Maryam Mohammadlou, Tahlita Zuiverloon, Jean-Paul van Basten, Sita Vermeulen,  Adam Kowalewski, Parandzem Khachatryan, Alberto Nakauma-González, Domingos Oliveira, Geert Litjens, Nadieh Khalili
 

@@ -3,7 +3,7 @@ title_long: Pulmonary Nodule Malignancy Risk Calibration
 finished: false
 picture: software/nodule_malignancy_risk_calibration_logo.png
 template: project-single
-groups: diag
+groups: cair
 description: Calibration of a deep learning algorithm’s outputs for malignancy risk estimation of pulmonary nodules detected at low-dose screening CT.
 bibkeys: Venk21
 

@@ -2,8 +2,8 @@ title: Bram Platel
 name: Bram Platel
 template: people-single
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 position: Research Scientist
 type: scientist
 picture: people/default_member_image.jpg

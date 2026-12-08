@@ -3,8 +3,8 @@ title_long: TWIN-X: Multimodal Digital Twins with Generative AI for Explainable 
 finished: false
 picture: projects/TWIN-X_logo_horizontal.jpg
 template: project-single
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 people: Anushka Ashish Kore, Merel Huisman, Henkjan Huisman
 description: "TWIN-X: Multimodal Digital Twins with Generative AI for Explainable Precision Medicine" is a European consortium of 19 partners from 13 countries, aiming to build trustworthy, explainable AI-driven digital twins that support clinicians in treating cardiovascular and oncological diseases.
 bibkeys:

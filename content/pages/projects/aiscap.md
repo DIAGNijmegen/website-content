@@ -4,7 +4,7 @@ finished: false
 type: general
 description: Developing the new generation of computational pathology algorithms capable of extracting interpretable pan-cancer and cancer-specific biomarkers with prognostic potential significantly beyond current manual grading systems.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Clément Grisi, Judith Lefkes, Khrystyna Faryna, Geert Litjens
 bibkeys: Gris23, Gris24, Lefk25, Lefk25a

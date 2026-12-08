@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 email: david.tellez@radboudumc.nl
 office: Route 812, room 2.39

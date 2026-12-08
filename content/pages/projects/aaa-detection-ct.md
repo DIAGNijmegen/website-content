@@ -1,5 +1,5 @@
 title: Automated AAA detection on CT scans
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/aaa21.jpg

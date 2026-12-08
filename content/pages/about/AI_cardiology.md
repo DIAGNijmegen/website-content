@@ -2,7 +2,7 @@ title: AI for Cardiology
 picture: projects/cara_lab1.png
 pi_picture: people/Jos_Thannhauser.jpg
 category: about
-groups: diag
+groups: cair
 section: research_groups
 show_in_overview: true
 read_more_url: /research/caralab/

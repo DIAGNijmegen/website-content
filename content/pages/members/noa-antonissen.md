@@ -4,8 +4,8 @@ template: people-single
 picture: people/Noa_Antonissen.jpg
 position: Postdoctoral Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: noa.antonissen@radboudumc.nl
 office: Route 767
 type: postdoc

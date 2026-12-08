@@ -4,7 +4,7 @@ template: people-single
 picture: people/Robin_Ooijer.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: robin.ooijer@radboudumc.nl
 office: 

@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Pathologist and Postdoctoral Researcher
 active: no
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 email: maschenka.balkenhol@radboudumc.nl
 office: Route 828, room 3.85

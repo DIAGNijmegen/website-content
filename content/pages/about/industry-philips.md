@@ -1,7 +1,7 @@
 title: Philips
 picture: about/philips-320.png
 category: about
-groups: diag
+groups: cair
 section: industry
 show_in_overview: true
 external_url: https://www.philips.nl/healthcare

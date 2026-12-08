@@ -3,8 +3,8 @@ title_long: Pancreatic cancer AI for genomics and personalized Medicine
 finished: true
 type: general
 template: project-single
-groups: pathology, diag
-default_group: diag
+groups: pathology,cair
+default_group: cair
 picture: projects/PANCAIM_logo.png
 people: Henkjan Huisman, John Hermans, Geert Litjens, Megan Schuurmans, Natália Alves, Pierpaolo Vendittelli, Steffen de Jong
 description:Investigation of AI for pancreatic cancer in radiology, pathology, genomics.

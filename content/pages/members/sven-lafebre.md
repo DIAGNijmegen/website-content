@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Research Software Engineer
 active: no
-groups: diag, rse
+groups: cair, rse
 default_group: rse
 email: 
 office: 

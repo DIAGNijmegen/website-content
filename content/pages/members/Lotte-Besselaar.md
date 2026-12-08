@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lotte_Besselaar.jpg
 position: Student assistant
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Lotte.Besselaar@radboudumc.nl
 type: student-assistant
 check_staff: Colin Jacobs

@@ -5,8 +5,8 @@ template: people-single
 picture: people/Stan_Noordman.png
 position: Postdoctoral Researcher
 active: yes 
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: stan.noordman@radboudumc.nl
 scholar: https://scholar.google.com/citations?user=CJyratgAAAAJ
 office: 

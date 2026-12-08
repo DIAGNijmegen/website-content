@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Visiting Researcher
 active: no
-groups: diag, pathology
-default_group: diag
+groups: cair, pathology
+default_group: cair
 type: student
 email: adam.kowalewski@pbs.edu.pl
 scholar: https://scholar.google.com/citations?user=oNSNG6AAAAAJ&hl=en&authuser=2

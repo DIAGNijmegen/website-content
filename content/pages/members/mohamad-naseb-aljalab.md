@@ -4,8 +4,8 @@ template: people-single
 picture: people/Mohamad_Naseb_Aljalab.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: mohamad.aljalab@radboudumc.nl
 office: 
 type: phd

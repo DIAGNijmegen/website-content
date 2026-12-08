@@ -1,5 +1,5 @@
 title: 2D Plane Detection in 3D prenatal ultrasound
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: false
 type: student
 picture: vacancies/paradigm_3D_screenshot_2x1.png

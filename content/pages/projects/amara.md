@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/amara.png
 template: project-single
-groups: diag
+groups: cair
 people: Renate Dinnessen, Dré Peeters, Cornelia Schaefer-Prokop, Mathias Prokop, Erik van der Heijden, Firdaus Mohamed Hoesein,  Pim de Jong, Rozemarijn Vliegenthart, Hester Gietema, Robin Cornelissen, Colin Jacobs
 description: Accurate malignancy risk estimation of pulmonary nodules using artificial intelligence
 bibkeys: Peet26, Dinn26, Dinn25a, Dinn25, Peet25a, Peet25, Peet24a, Peet24, Dinn24, Peet23

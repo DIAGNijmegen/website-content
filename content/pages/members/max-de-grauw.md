@@ -4,8 +4,8 @@ template: people-single
 picture: people/Max_de_Grauw.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: max.degrauw@radboudumc.nl
 office: 
 type: phd

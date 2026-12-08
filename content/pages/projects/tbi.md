@@ -4,7 +4,7 @@ finished: true
 type: general
 picture: projects/tbi.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Kevin Koschmieder, Bram van Ginneken, Anke van der Eerden, Rashindra Manniesing
 description: A system to automatically detect and quantify microbleeds in people who had traumatic brain injury is developed. 
 bibkeys: Kosc18, Heuv16

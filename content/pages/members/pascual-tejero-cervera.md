@@ -4,8 +4,8 @@ template: people-single
 picture: people/Pascual_Tejero_Cervera.png
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Pascual.TejeroCervera@radboudumc.nl
 office:
 telephone:

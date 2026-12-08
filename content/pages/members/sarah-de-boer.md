@@ -4,8 +4,8 @@ template: people-single
 picture: people/Sarah_de_Boer.jpeg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: sarah.deboer@radboudumc.nl
 office: 
 type: phd

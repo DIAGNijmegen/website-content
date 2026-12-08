@@ -4,7 +4,7 @@ template: people-single
 picture: people/Laura_Wagenaar.jpeg
 position: Project Manager
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Laura.Wagenaar@radboudumc.nl
 office: 

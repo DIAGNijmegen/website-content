@@ -4,7 +4,7 @@ template: people-single
 picture: people/Carlijn_Lems.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: carlijn.lems@radboudumc.nl
 office: Route 812, room 2.39

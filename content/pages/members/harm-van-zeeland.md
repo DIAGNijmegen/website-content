@@ -4,8 +4,8 @@ template: people-single
 picture: people/Harm_van_Zeeland.jpg
 position: Research Software Engineer
 active: yes
-groups: diag, rse, rtc, pathology
-default_group: diag
+groups: cair, rse, rtc, pathology
+default_group: cair
 email: harm.vanzeeland@radboudumc.nl
 office: Route 767, Room 2.25
 telephone:

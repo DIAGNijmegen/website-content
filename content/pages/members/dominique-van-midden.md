@@ -4,7 +4,7 @@ template: people-single
 picture: people/Dominique_van_Midden.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: dominique.vanmidden@radboudumc.nl
 office: Route 827, room 3.98

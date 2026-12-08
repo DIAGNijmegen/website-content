@@ -4,8 +4,8 @@ template: people-single
 picture: people/Rick_Volleberg.jpg
 position: Postdoc, Postdoctoral researcher
 active: yes
-groups: diag, cara-lab
-default_group: diag
+groups: cair, cara-lab
+default_group: cair
 email: Rick.Volleberg@radboudumc.nl
 office: Route 616, CARA Lab
 type: phd, staff

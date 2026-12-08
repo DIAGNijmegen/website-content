@@ -4,7 +4,7 @@ template: people-single
 picture: people/pedro.jpg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: 
 office: 

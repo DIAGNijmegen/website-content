@@ -1,5 +1,5 @@
 title: Detecting and quantifying lymphocytes in CD8, CD3 and Ki-67 marked immunohistochemistry slides using deep learning.
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/pdl1-project.png

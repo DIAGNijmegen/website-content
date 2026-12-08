@@ -1,5 +1,5 @@
 title: Automated Detection and Grading of Hip Osteoartritis
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: projects/hipoa.png

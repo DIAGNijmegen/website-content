@@ -1,5 +1,5 @@
 title: Body composition assessment in 3D CT and MR images
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: projects/body-composition.jpg

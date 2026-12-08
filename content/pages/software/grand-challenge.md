@@ -3,7 +3,7 @@ title_long: Grand Challenges in Biomedical Image Analysis
 finished: false
 picture: software/grand-challenge.png
 template: project-single
-groups: rse, diag, rtc
+groups: rse,cair, rtc
 people: James Meakin, Henkjan Huisman, Sjoerd Kerkstra, Paul Konstantin Gerke, Harm van Zeeland, Miriam Groeneveld, Anne Mickan, Chris van Run, Thomas Koopman 
 description: The home of challenges in biomedical imaging.
 bibkeys:

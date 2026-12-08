@@ -4,8 +4,8 @@ template: people-single
 picture: people/Marlie_Besouw.jpg 
 position: PhD Candidate
 active: yes 
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: marlie.besouw@radboudumc.nl
 office: Route 767 room 32
 type: phd

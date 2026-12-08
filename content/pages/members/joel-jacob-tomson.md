@@ -4,8 +4,8 @@ template: people-single
 picture: people/Joel_Jacob_Tomson.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: JoelJacob.Tomson@radboudumc.nl
 office: 
 type: phd

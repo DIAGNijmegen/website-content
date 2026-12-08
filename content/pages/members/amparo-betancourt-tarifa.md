@@ -4,8 +4,8 @@ template: people-single
 picture: people/Amparo_Betancourt_Tarifa.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: amparosoeli.betancourttarifa@radboudumc.nl
 office: Route 767
 telephone:

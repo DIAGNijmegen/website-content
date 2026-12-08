@@ -3,7 +3,7 @@ title_long: UNmasking the Invisible Cancer
 finished: false 
 picture: projects/unic.png
 template: project-single
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 people: Chella van der Post, Francesco Ciompi, Iris Nagtegaal, Jeroen van der Laak, Robin Lomans
 description: The aim of UNIC is to develop artificial intelligence methods to refine diffuse-type gastric cancer (DGC) diagnostics. 

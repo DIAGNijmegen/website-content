@@ -4,8 +4,8 @@ template: people-single
 picture: people/Cornelia_Schaefer_Prokop.jpg
 position: Senior Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: cornelia.schaefer-prokop@radboudumc.nl
 office:
 type: postdoc

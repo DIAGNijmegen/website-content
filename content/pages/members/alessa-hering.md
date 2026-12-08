@@ -4,8 +4,8 @@ template: people-single
 picture: people/Alessa_Hering.jpg
 position: Assistant Professor
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: alessa.hering@radboudumc.nl
 office: Route 767, Room 31
 linkedin: https://www.linkedin.com/in/alessa-hering-930557197/

@@ -5,7 +5,7 @@ picture: projects/SM_kidney2-1.jpg
 people: Meyke Hermsen, Jeroen van der Laak, Luuk Hilbrands, Bart Smeets, Friedrich Feuerhake
 description: The investigation of the role of immune cell subsets in interstitial fibrosis and tubular atrophy in renal allografts, using multiplex immunohistochemistry and Deep Learning.
 template: project-single
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 bibkeys: Herm17, Herm18, Herm19, Herm20
 disable_gradient: true

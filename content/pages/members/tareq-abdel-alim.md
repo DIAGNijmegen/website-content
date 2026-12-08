@@ -4,7 +4,7 @@ template: people-single
 picture: people/Tareq_Abdel_Alim.jpeg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Tareq.AbdelAlim@radboudumc.nl
 office: Route 812, room 2.39

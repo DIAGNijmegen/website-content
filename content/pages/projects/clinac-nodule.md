@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/clinac-nodule.png
 template: project-single
-groups: diag
+groups: cair
 people: Noa Antonissen, Colin Jacobs
 description: The project focuses on accelerating the clinical implementation of AI-based risk stratification for pulmonary nodule management
 

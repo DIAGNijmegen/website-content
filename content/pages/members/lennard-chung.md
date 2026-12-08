@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lennard_Chung.png
 position: Master Student
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Lennard.Chung@radboudumc.nl
 office: 
 type: student

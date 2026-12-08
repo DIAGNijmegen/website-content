@@ -3,7 +3,7 @@ title_long: Pulmonary Nodule Malignancy Risk Estimation
 finished: false
 picture: software/pulmonary-nodule-malignancy-risk-estimation-logo.png
 template: project-single
-groups: diag
+groups: cair
 people: Kiran Vaidhya Venkadesh, Bram van Ginneken, Mathias Prokop, Colin Jacobs
 description: Deep learning for malignancy risk estimation of pulmonary nodules detected at low-dose screening CT
 bibkeys: Venk21

@@ -3,8 +3,8 @@ title_long: PROMETHEUS - Multimodal and Agentic AI Systems for Precision Prostat
 finished: false
 picture: vacancies/PCaMRI.jpg
 template: project-single
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 people: Mohamad Naseb Aljalab, Anindo Saha, Henkjan Huisman, Jurgen Fütterer
 description: Developing and validating multimodal and agentic AI systems that support personalised decision-making in prostate cancer care.
 bibkeys:

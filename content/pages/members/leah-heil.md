@@ -2,11 +2,11 @@ title: Leah Heil
 name: Leah Heil
 template: people-single 
 picture: people/Leah_Heil.png
-groups: diag, cara-lab 
+groups: cair, cara-lab 
 position: PhD Candidate
 type: phd
 active: yes 
-default_group: diag 
+default_group: cair 
 office: Route 614, CARA Lab
 email: leah.heil@radboudumc.nl
 check_staff: Jos Thannhauser

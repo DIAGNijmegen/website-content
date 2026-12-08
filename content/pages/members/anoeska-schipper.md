@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: diag, ai-for-health
-default_group: diag
+groups: cair, ai-for-health
+default_group: cair
 email: anoeska.schipper@radboudumc.nl
 office: Route 767, room 35
 type: phd

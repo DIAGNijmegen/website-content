@@ -4,7 +4,7 @@ template: people-single
 picture: people/Frederique_Meeuwsen.jpeg
 position: Pathologist and Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 linkedin: https://www.linkedin.com/in/fr%C3%A9d%C3%A9rique-meeuwsen-a295425b/
 scholar: https://scholar.google.com/citations?hl=en&pli=1&user=Ww2r4N8AAAAJ
 default_group: pathology

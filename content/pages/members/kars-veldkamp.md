@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate 
 active: no 
-groups: diag
-default_group: diag 
+groups: cair
+default_group: cair 
 email: Kars.Veldkamp@radboudumc.nl 
 office: Radboudumc Center of Expertise for Parkinson & Movement Disorders, Route 914
 type: phd 

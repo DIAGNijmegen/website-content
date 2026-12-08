@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Assistant Professor
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: peter.koopmans@radboudumc.nl
 office: Route 875
 telephone: 

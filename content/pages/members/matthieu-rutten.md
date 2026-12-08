@@ -4,8 +4,8 @@ template: people-single
 picture: people/Matthieu_Rutten.jpg
 position: Associate Professor, Radiologist
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: matthieu.rutten@radboudumc.nl
 office: Route 766, Room 27
 telephone:

@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/merai_logo.png
 template: project-single
-groups: diag
+groups: cair
 people: Bogdan Obreja, Fennie van der Graaf, Michel Vitale, Lisa Klok, Alonso Cerrato Nieto, Colin Jacobs, Mathias Prokop, Marianne Boenink, Mira Vegter
 description: MERAI Lab is a collaboration between Radboudumc and MeVis Medical Solutions AG with the aim to create AI solutions in the lung oncology field.
 bibkeys: Steg26, Peet26, Niet26, Vita26, Vita26a, Obre26, Steg26, Gaur25, Obre25, Vita24, Graa24c, Obre24, Graa24b

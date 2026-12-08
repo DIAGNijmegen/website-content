@@ -4,7 +4,7 @@ finished: true
 type: general
 picture: projects/prostate.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Matin Hosseinzadeh, Oscar Debats, Henkjan Huisman
 description: The investigation of AI for prostate radiology. 
 bibkeys: 

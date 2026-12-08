@@ -4,7 +4,7 @@ template: people-single
 picture: people/Diletta_Fioretti.jpg
 position: Master Student
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Diletta.Fioretti@radboudumc.nl
 office: 

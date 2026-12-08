@@ -1,7 +1,7 @@
 title: Siemens Healthineers
 picture: about/siemens.png
 category: about
-groups: diag
+groups: cair
 section: industry
 show_in_overview: true
 external_url: https://www.siemens-healthineers.com/

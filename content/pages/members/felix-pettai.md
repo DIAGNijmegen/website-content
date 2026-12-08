@@ -4,7 +4,7 @@ template: people-single
 picture: people/Felix_Pettai.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Felix.Pettai@radboudumc.nl
 office: 

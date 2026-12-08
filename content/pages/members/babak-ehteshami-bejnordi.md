@@ -7,7 +7,7 @@ active: no
 email: babak@radboudumc.nl
 office: Route 812, room 2.39
 type: phd
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 
 Babak Ehteshami Bejnordi was a PhD candidate at DIAG/CPG, working on histopathological diagnosis of breast cancer using machine learning.

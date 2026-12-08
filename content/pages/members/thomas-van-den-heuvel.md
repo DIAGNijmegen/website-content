@@ -7,8 +7,8 @@ active: no
 email: thomas.vandenheuvel@radboudumc.nl
 office: Route 767, room 16
 type: postdoc
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 linkedin: http://www.linkedin.com/in/thomas-van-den-heuvel-76a97a5a
 scholar: http://scholar.google.com/citations?user=tcPB7ogAAAAJ&hl
 check_staff: Alessa Hering

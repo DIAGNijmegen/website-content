@@ -4,8 +4,8 @@ template: people-single
 picture: people/Mirre_Scholte.png
 position: Assistant Professor
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: mirre.scholte@radboudumc.nl
 office: Route 767
 type: postdoc

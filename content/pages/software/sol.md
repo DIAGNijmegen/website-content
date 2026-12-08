@@ -3,7 +3,7 @@ title_long: SOL - Deep Learning GPU Cluster
 finished: false
 picture: software/sol-logo.jpg
 template: project-single
-groups: rse, diag, rtc
+groups: rse,cair, rtc
 people: Rita Bijlsma, Paul Konstantin Gerke, Sil van de Leemput, Thomas de Bel, Matin Hosseinzadeh, Xie Weiyi, Patrick Brand
 description: RTC AI's cluster for training and applying automated image analysis tools.
 bibkeys: 

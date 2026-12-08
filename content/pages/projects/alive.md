@@ -4,7 +4,7 @@ finished: false
 type: general
 description: Using AI to predict which vulvar premalignant lesions (LS/dVIN) will progress to cancer, enabling personalized care and reducing overtreatment.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Felix Pettai, Laura Galvez Jimenez, Jeroen van der Laak, Michiel Simons, Joanne de Hullu, Mieke ten Eikelder
 bibkeys:

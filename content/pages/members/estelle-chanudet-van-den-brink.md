@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Project Leader
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: estelle.chanudet-vandenbrink@radboudumc.nl
 office: 

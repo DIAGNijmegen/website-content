@@ -2,11 +2,11 @@ title: Mourya Bandaru
 name: Mourya Bandaru
 template: people-single 
 picture: people/Mourya_Bandaru.jpg
-groups: diag, cara-lab 
+groups: cair, cara-lab 
 position: MSc Student, MSc Student
 type: student, student
 active: no
-default_group: diag 
+default_group: cair 
 office: Route 616, CARA Lab
 email: Mourya.Bandaru@radboudumc.nl
 linkedin: https://www.linkedin.com/in/noah-hoogenboom/](https://in.linkedin.com/in/mourya-bandaru

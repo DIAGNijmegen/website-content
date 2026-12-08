@@ -4,8 +4,8 @@ template: people-single
 picture: people/Rianne_Weber.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: rianne.weber@radboudumc.nl
 office: 
 type: phd

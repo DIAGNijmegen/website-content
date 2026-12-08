@@ -4,8 +4,8 @@ template: people-single
 picture: people/Steven_Schalekamp.jpg
 position: Radiologist
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: steven.schalekamp@radboudumc.nl
 office: 
 type: phd

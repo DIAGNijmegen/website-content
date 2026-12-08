@@ -4,7 +4,7 @@ template: people-single
 picture: people/Ananda_van_der_Kamp.jpg
 position: Visiting Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Ananda.vanderKamp@radboudumc.nl
 office: 

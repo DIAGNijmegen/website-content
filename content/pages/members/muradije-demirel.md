@@ -4,7 +4,7 @@ template: people-single
 picture: people/Muradije_Demirel.jpg
 position: Research Technician
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: muradije.demirel@radboudumc.nl
 office: Route 812, room 2.39

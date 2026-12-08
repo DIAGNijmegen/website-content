@@ -5,7 +5,7 @@ date: 2019-01-31
 type: general
 description: The aim of ExaMode is to collect training data with limited human interaction for the processing of exascale volumes of healthcare data.
 template: project-single
-groups: diag, pathology, rtc
+groups: cair, pathology, rtc
 default_group: pathology
 people: Francesco Ciompi, Jeroen van der Laak, Mart van Rijthoven, Miriam Groeneveld, Witali Aswolinskiy
 bibkeys: Tell19,Swid19,Bokh19

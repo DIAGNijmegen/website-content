@@ -4,8 +4,8 @@ template: people-single
 picture: people/Saikat_Roy.jpg
 position: Visiting Researcher
 active: yes 
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: saikat.roy@radboudumc.nl
 office:
 type: student

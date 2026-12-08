@@ -4,7 +4,7 @@ template: people-single
 picture: people/Daan_Schouten.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: daan.schouten@radboudumc.nl
 office: 

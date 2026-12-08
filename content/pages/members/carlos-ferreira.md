@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Visiting PhD Candidate
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: carlos.a.ferreira@inesctec.pt
 office:
 type: student

@@ -1,7 +1,7 @@
 title: ScreenPoint
 picture: about/screenpoint.png
 category: about
-groups: diag
+groups: cair
 section: spin_offs
 show_in_overview: true
 external_url: http://www.screenpoint-medical.com/

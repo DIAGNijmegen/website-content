@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/comfort_logo.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Sarah de Boer, Hartmut Häntze, Myrthe Buser, Jen Dusseljee, Paul Zimmer, Alessa Hering
 description: We aim to improve the efficiency of kidney and prostate cancer screening by using artificial intelligence. 
 bibkeys: Hänt24, Boer25

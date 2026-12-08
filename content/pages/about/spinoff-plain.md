@@ -1,7 +1,7 @@
 title: Plain Medical
 picture: about/plain-medical.png
 category: about
-groups: diag
+groups: cair
 section: spin_offs
 show_in_overview: true
 external_url: https://plain-medical.com/

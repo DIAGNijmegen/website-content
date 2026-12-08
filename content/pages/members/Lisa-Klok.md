@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lisa_Klok.png
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: lisa.klok@radboudumc.nl
 office: Route 767
 telephone:

@@ -4,7 +4,7 @@ finished: false
 type: general
 description: Developing and evaluating artificial intelligence strategies to explore the connections between gut and brain in health and disease.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Francesco Ciompi, Annemarie Boleij, Nils Kohn, Agata Polejowska, Alem Gusinac, Jeshua Tromp, Judith Grolleman, Fazael Ayatollahi
 bibkeys: Pole24a, Pole24b

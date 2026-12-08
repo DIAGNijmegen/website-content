@@ -4,7 +4,7 @@ template: people-single
 picture: people/Fazael_Ayatollahi.jpg
 position: Scientific Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 office: Route 812, room 2.39
 email: fazael.ayatollahi@radboudumc.nl

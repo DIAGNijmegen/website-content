@@ -4,8 +4,8 @@ template: people-single
 picture: people/Bram_van_Ginneken.jpg
 position: Professor, Scientific Co-Director
 active: yes
-groups: diag, cara-lab
-default_group: diag
+groups: cair, cara-lab
+default_group: cair
 email: bram.vanginneken@radboudumc.nl
 type: faculty, staff
 scholar: http://scholar.google.com/citations?user=O1j6_MsAAAAJ

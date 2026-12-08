@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD candidate
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: miguel.fernandes@radboudumc.nl
 type: phd
 

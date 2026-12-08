@@ -7,8 +7,8 @@ active: no
 email: mariasofia.sappia@radboudumc.nl 
 office: 
 type: phd 
-groups: diag 
-default_group: diag 
+groups: cair 
+default_group: cair 
 linkedin: https://www.linkedin.com/in/maria-sofia-sappia/ 
 scholar: https://scholar.google.com/citations?user=V2uX8uQAAAAJ&hl=en
 check_staff: Keelin Murphy

@@ -4,7 +4,7 @@ template: people-single
 picture: people/gonzalo_de_toro.png
 position: Visiting guest researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: 
 office: 

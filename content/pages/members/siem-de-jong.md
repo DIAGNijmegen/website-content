@@ -4,7 +4,7 @@ template: people-single
 picture: people/Siem_de_Jong.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: siem.dejong@radboudumc.nl
 office: 

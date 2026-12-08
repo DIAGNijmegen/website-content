@@ -4,7 +4,7 @@ template: people-single
 picture: people/Jen_Dusseljee.jpeg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 type: phd
 email: jen.dusseljee@radboudumc.nl

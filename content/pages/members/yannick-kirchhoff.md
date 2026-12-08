@@ -4,8 +4,8 @@ template: people-single
 picture: people/yannick-kirchhoff.jpg
 position: Visiting Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: yannick.kirchhoff@radboudumc.nl
 office: 
 type: student

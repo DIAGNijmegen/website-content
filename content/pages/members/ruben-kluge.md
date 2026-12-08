@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Master Student
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: ruben.kluge@radboudumc.nl
 office: 
 linkedin: https://www.linkedin.com/in/ruben-kluge-21472496/

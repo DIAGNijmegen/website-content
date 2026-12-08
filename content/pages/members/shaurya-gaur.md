@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Master Student
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: shaurya.gaur@ru.nl
 linkedin: https://www.linkedin.com/in/shaurgaur/
 scholar: https://scholar.google.com/citations?user=LoZr4WsAAAAJ&hl=en

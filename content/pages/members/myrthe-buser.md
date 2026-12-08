@@ -4,8 +4,8 @@ template: people-single
 picture: people/Myrthe_Buser.PNG
 position: Postdoctoral Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 type: phd
 email: myrthe.buser@radboudumc.nl
 linkedin: https://www.linkedin.com/in/myrthe-buser/

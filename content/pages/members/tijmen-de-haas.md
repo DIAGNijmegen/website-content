@@ -4,8 +4,8 @@ template: people-single
 picture: people/tijmen_dehaas.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: tijmen.dehaas@radboudumc.nl
 office: 
 linkedin: https://www.linkedin.com/in/tijmen-de-haas-84182a208/?originalSubdomain=nl

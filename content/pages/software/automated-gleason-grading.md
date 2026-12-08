@@ -2,7 +2,7 @@ title: Automated Gleason Grading
 template: project-single
 picture: software/automated_gleason_grading.png
 description: Automated analysis of prostate biopsies following the Gleason grading system.
-groups: pathology, diag
+groups: pathology,cair
 people: Wouter Bulten, Geert Litjens, Hans Pinckaers, Thomas de Bel, Christina Hulsbergen-van de Kaa, Robert Vink, Hester van Boven, Jeroen van der Laak, Bram van Ginneken
 bibkeys: Bult20, bult19, Bel19, Band17
 openseadragon: true

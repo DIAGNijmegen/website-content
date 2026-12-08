@@ -4,7 +4,7 @@ finished: false
 type: general
 description: PARROT is a public benchmark for pathology assistant robustness to prompt rewording.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Sebastiaan Ram, Geert Litjens, Giulia Corso, Gonzalo de Toro, Maeve van den Aakster
 

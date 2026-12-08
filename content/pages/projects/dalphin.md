@@ -4,7 +4,7 @@ finished: false
 type: general
 description: The aim of DALPHIN is to develop a multicentric open benchmark for digital pathology assistants.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Francesco Ciompi, Nadieh Khalili, Carlijn Lems, Frédérique Meeuwsen, Sander Moonemans, Natalie Klubickova
 

@@ -4,7 +4,7 @@ template: people-single
 picture: people/Meta_Tax.jpg
 position: Project Manager
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Meta.Tax@radboudumc.nl
 office: 

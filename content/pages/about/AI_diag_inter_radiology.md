@@ -2,7 +2,7 @@ title: AI for Diagnostic and Interventional Radiology
 picture: projects/pelvic.jpg
 pi_picture: people/Henkjan_Huisman.jpg 
 category: about
-groups: diag
+groups: cair
 section: research_groups
 show_in_overview: true
 read_more_url: /research/pelvic/

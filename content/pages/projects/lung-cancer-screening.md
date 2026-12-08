@@ -4,7 +4,7 @@ finished: true
 type: general
 picture: projects/lung-cancer-screening.png
 template: project-single
-groups: diag
+groups: cair
 people: Kiran Vaidhya Venkadesh, Colin Jacobs, Bram van Ginneken, Mathias Prokop
 description: We aim to improve the efficiency of lung cancer screening by using artificial intelligence. 
 bibkeys: Venk23, Venk22, Venk21a, Venk21, Venk20

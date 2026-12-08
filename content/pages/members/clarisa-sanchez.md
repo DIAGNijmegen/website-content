@@ -5,7 +5,7 @@ template: people-single
 picture: people/Clarisa_Sánchez.jpg
 position: Associate Professor, Scientific Co-Director
 active: no, yes
-groups: diag, cara-lab
+groups: cair, cara-lab
 default_group: cara-lab
 email: clara.sanchezgutierrez@radboudumc.nl
 office: Route 767, Room 31

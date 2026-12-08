@@ -4,8 +4,8 @@ template: people-single
 picture: people/Xuan_Loc_Pham.jpg
 position: PhD Candidate
 active: yes 
-groups: diag
-default_group: diag 
+groups: cair
+default_group: cair 
 email: xuanloc.pham@radboudumc.nl
 office: Route 767, room 25
 linkedin: https://www.linkedin.com/in/xuan-loc-pham-077a25186/

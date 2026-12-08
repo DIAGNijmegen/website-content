@@ -4,8 +4,8 @@ template: people-single
 picture: people/Anindo_Saha.png
 position: Postdoctoral Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: anindya.shaha@radboudumc.nl
 scholar: https://scholar.google.com/citations?user=Ve1DcokAAAAJ&hl=en
 office: 

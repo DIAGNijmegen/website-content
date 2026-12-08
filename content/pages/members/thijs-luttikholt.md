@@ -4,8 +4,8 @@ template: people-single
 picture: people/Thijs_Luttikholt.jpg 
 position: PhD Candidate 
 active: yes 
-groups: diag, cara-lab
-default_group: diag 
+groups: cair, cara-lab
+default_group: cair 
 email: Thijs.Luttikholt@radboudumc.nl 
 office: Route 616, CARA Lab 
 type: phd 

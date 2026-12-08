@@ -4,8 +4,8 @@ template: people-single
 picture: people/Koen_Dercksen.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: koen.dercksen@radboudumc.nl
 office: Route 441
 type: phd

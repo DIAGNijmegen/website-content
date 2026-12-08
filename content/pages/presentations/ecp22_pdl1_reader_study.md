@@ -3,7 +3,7 @@ template: presentation-single
 picture: posters/ecp22_pdl1_reader_study.jpg
 arxiv:
 author_list: Leander van Eekelen, Enrico Munari, Ilaria Girolami, Albino Eccher, Jeroen van der Laak, Katrien Grünberg, Monika Looijen-Salamon, Shoko Vos, Francesco Ciompi
-groups: pathology, diag
+groups: pathology,cair
 date: 2022-10-03
 
 Artificial intelligence (AI) based quantification of cell-level PD-L1 status enables spatial analysis and

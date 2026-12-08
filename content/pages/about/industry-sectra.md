@@ -1,7 +1,7 @@
 title: Sectra
 picture: about/sectra-320.png
 category: about
-groups: diag
+groups: cair
 section: industry
 show_in_overview: true
 external_url: https://sectra.com/

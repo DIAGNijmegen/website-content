@@ -4,8 +4,8 @@ template: people-single
 picture: people/Romain_Andre.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: romain.andre@radboudumc.nl
 office: 
 type: phd

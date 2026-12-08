@@ -4,8 +4,8 @@ template: people-single
 picture: people/Keelin_Murphy.jpg
 position: Assistant Professor
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: keelin.murphy@radboudumc.nl
 office: 
 telephone: +353 876292652

@@ -4,7 +4,7 @@ finished: false
 type: general
 description: Developing an AI assistant that supports pathologists in their diagnosis by analyzing tissue images and explaining its reasoning in plain text.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Francesco Ciompi, Jeroen van der Laak, Geert Litjens, Sander Moonemans, Sebastiaan Ram, Meta Tax, Thomas Mulder
 bibkeys:

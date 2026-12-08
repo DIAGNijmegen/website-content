@@ -4,8 +4,8 @@ template: people-single
 picture: people/Tommaso_Russo.jpeg
 position: Visiting Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Tommaso.Russo@radboudumc.nl
 office: 
 type: student

@@ -4,8 +4,8 @@ template: people-single
 picture: people/default_member_image.jpg
 position: PhD Candidate
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: cheryl.sital@radboudumc.nl
 type: phd
 linkedin: https://www.linkedin.com/in/cheryl-sital/

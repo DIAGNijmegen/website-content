@@ -4,7 +4,7 @@ template: people-single
 picture: people/Jeroen_van_der_Laak.jpg
 position: Professor
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: jeroen.vanderlaak@radboudumc.nl
 office: Route 846, Room 4.08

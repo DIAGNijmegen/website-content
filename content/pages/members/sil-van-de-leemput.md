@@ -4,7 +4,7 @@ template: people-single
 picture: people/Sil_van_de_Leemput.jpg
 position: Research Scientist RTC AI
 active: yes
-groups: rtc, diag
+groups: rtc,cair
 default_group: rtc
 email: sil.vandeleemput@radboudumc.nl
 office: Route 767, Room 2.25

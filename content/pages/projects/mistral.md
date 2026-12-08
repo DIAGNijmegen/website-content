@@ -4,7 +4,7 @@ finished: true
 type: general
 picture: news/cad4covidxray.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Keelin Murphy, Bram van Ginneken
 description: Strategies for mitigation of COVID-19 transmission and severity in a low resource setting.
 bibkeys:

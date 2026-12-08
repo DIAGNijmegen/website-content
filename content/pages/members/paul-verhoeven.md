@@ -4,7 +4,7 @@ template: people-single
 picture: people/paul_verhoeven.jpg
 position: Master Student
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: 
 office: 

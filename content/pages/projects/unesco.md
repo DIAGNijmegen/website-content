@@ -3,7 +3,7 @@ title_long: Uncertainty Estimation for Computational Pathology
 finished: true 
 picture: projects/unesco.png
 template: project-single
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology 
 people: Jasper Linmans, Geert Litjens, Jeroen van der Laak
 description: The aim of UNESCO is to study techniques for estimating uncertainty in computational pathology.

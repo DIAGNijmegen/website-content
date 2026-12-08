@@ -4,8 +4,8 @@ template: people-single
 picture: people/Nynke_Dijkhuis.jpeg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Nynke.Dijkhuis@radboudumc.nl
 office: 
 type: phd

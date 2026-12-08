@@ -4,7 +4,7 @@ template: people-single
 picture: people/Clement_Grisi.png
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: clement.grisi@radboudumc.nl
 office: Route, Room 

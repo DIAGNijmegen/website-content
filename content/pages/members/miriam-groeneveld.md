@@ -4,7 +4,7 @@ template: people-single
 picture: people/Miriam_Groeneveld.jpg
 position: Product Owner
 active: yes
-groups: diag, radiology, rse, rtc
+groups: cair, radiology, rse, rtc
 default_group: rse
 email: Miriam.Groeneveld@radboudumc.nl
 linkedin: https://www.linkedin.com/in/miriam-groeneveld-96664242/

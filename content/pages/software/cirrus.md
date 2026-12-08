@@ -4,7 +4,7 @@ finished: false
 picture: software/cirrus.png
 template: project-single
 description: CIRRUS is the workstation platform for DIAG
-groups: rse, diag, rtc
+groups: rse,cair, rtc
 people: Paul Konstantin Gerke, Colin Jacobs, James Meakin
 bibkeys: 
 

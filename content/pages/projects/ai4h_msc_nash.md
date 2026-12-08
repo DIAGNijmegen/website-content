@@ -1,5 +1,5 @@
 title: AI-based quantification of non-alcoholic steatohepatitis
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/msc_nash.jpg

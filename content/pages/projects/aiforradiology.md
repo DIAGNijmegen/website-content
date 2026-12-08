@@ -4,7 +4,7 @@ finished: true
 type: general
 picture: projects/aiforradiology.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Kicky van Leeuwen, Maarten de Rooij, Steven Schalekamp, Bram van Ginneken, Matthieu Rutten
 description: A large number of AI products are now on the market. How should AI be implemented in radiology practice? 
 bibkeys: 

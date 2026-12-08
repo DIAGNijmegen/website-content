@@ -4,7 +4,7 @@ template: people-single
 picture: people/Dre_Peeters.jpg
 position: AI Platform Manager
 active: yes
-groups: rtc, diag
+groups: rtc,cair
 default_group: rtc
 email: dre.peeters@radboudumc.nl
 office: Route 767, Room 2.27

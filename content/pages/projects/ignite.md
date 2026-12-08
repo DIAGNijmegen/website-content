@@ -3,7 +3,7 @@ title_long: IGNITE
 finished: false 
 picture: projects/ignite.png
 template: project-single
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology 
 people: Leander van Eekelen, Joey Spronck, Francesco Ciompi
 description: The goal of IGNITE is to use automatic biomarker extraction with deep learning to predict the response of non-small cell lung cancer patients to immunotherapy.

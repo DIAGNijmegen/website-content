@@ -4,8 +4,8 @@ template: people-single
 picture: people/Michel_Vitale.jpeg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: michel.vitale@radboudumc.nl
 office: Route 767
 telephone:

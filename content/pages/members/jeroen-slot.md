@@ -4,8 +4,8 @@ template: people-single
 picture: people/Jeroen_Slot.jpg
 position: Technical Data Manager
 active: yes
-groups: diag, pathology
-default_group: diag
+groups: cair, pathology
+default_group: cair
 type: tech
 email: Jeroen.Slot@radboudumc.nl
 office:

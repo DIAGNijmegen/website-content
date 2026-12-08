@@ -1,5 +1,5 @@
 title: Machine Learning in Acute Care: Liver & Spleen
-groups: ai-for-health, diag 
+groups: ai-for-health,cair 
 finished: true
 type: student 
 picture: vacancies/trauma-ai-liver.jpg

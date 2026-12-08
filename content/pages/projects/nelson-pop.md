@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/kwf-nelson2.png
 template: project-single
-groups: diag
+groups: cair
 people: Noa Antonissen, Ernst Scholten, Hester Gietema, Rozemarijn Vliegenthart, Cornelia Schaefer-Prokop, Mathias Prokop, Colin Jacobs
 description: Accurate estimation of the probability of lung cancer of screen-detected pulmonary nodules using artificial intelligence
 bibkeys: Suaz26, Peet26, Zhon26, Bunk26, Obre26, Anto25d, Anto25b, Anto25a, Peet25a, Anto25, Zhon24, Anto24a, Anto23a, Anto23, Sido23

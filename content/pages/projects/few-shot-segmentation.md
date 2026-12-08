@@ -1,5 +1,5 @@
 title: Few-shot learning for medical image segmentation
-groups: ai-for-health, diag
+groups: ai-for-health,cair
 finished: true
 type: student
 picture: vacancies/segmentation.jpg

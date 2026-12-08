@@ -4,7 +4,7 @@ template: people-single
 picture: people/Leander_van_Eekelen_2023.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: leander.vaneekelen@radboudumc.nl
 office: Route 812, room 2.39

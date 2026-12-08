@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Visiting Professor
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: solene-florence.jacquet-kammerer@radboudumc.nl
 type: student

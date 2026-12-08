@@ -4,8 +4,8 @@ template: people-single
 picture: people/Weixi_Yi.jpg
 position: Visiting Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: weixi.yi@radboudumc.nl
 office: 
 type: student

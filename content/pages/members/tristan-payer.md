@@ -4,7 +4,7 @@ template: people-single
 picture: people/default_member_image.jpg
 position: Master Student
 active: no
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: tristan.payer@radboudumc.nl
 office: Route 812, room 2.39

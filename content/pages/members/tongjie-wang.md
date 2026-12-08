@@ -4,7 +4,7 @@ template: people-single
 picture: people/Tongjie_Wang.jpeg
 position: Postdoctoral Researcher
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 type: postdoc
 email: t.j.wang@erasmusmc.nl

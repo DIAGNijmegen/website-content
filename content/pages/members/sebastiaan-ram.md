@@ -4,7 +4,7 @@ template: people-single
 picture: people/Sebastiaan_Ram.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: sebastiaan.ram@radboudumc.nl
 office: 

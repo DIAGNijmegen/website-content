@@ -4,8 +4,8 @@ template: people-single
 picture: people/Anushka_Ashish_Kore.jpg
 position: Research Scientist RTC AI, PhD Candidate
 active: no, yes
-groups: rtc, diag
-default_group: diag
+groups: rtc,cair
+default_group: cair
 email: AnushkaAshish.Kore@radboudumc.nl
 type: tech, phd
 linkedin: https://www.linkedin.com/in/anushka-kore/

@@ -4,7 +4,7 @@ template: people-single
 picture: people/Anouk_Bouwmeester.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: Anouk.Bouwmeester@radboudumc.nl
 office: 

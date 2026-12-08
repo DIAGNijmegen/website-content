@@ -4,7 +4,7 @@ template: people-single
 picture: people/Thomas_Mulder.jpg
 position: Technical Data Manager
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 type: tech
 email: thomas.mulder@radboudumc.nl

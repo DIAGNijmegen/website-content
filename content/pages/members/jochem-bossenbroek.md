@@ -4,7 +4,7 @@ template: people-single
 picture: people/Jochem_Bossenbroek.jpeg
 position: Bigpicture Transition Leader
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: jochem.bossenbroek@radboudumc.nl
 type: postdoc

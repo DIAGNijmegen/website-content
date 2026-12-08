@@ -5,7 +5,7 @@ date: 2026-04-16
 type: general
 picture: projects/text-mining-PR.jpg
 template: project-single
-groups: diag, rtc
+groups: cair, rtc
 people: Anushka Ashish Kore, Silvan Quax, Esmée Bakker, Alina Vrieling, Sander Beekhuis
 description: Extracting lifestyle information for prevention-related research from clinical notes using text mining and NLP techniques
 bibkeys:

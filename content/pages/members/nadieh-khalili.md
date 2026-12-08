@@ -4,7 +4,7 @@ template: people-single
 picture: people/nadieh.PNG
 position: Researcher in Talent Track
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: nadieh.khalili@radboudumc.nl
 type: faculty

@@ -4,8 +4,8 @@ template: people-single
 picture: people/Bendik_Skarre_Abrahamsen.jpg
 position: Visiting Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: BendikSkarre.Abrahamsen@radboudumc.nl
 office: 
 type: student

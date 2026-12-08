@@ -1,7 +1,7 @@
 title: Thirona
 picture: about/thirona.png
 category: about
-groups: diag
+groups: cair
 section: spin_offs
 show_in_overview: true
 external_url: http://thirona.eu/

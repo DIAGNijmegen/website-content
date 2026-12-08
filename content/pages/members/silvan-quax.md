@@ -4,7 +4,7 @@ template: people-single
 picture: people/Silvan_Quax.jpg
 position: Head RTC AI
 active: yes, yes, no
-groups: rtc, diag, cara-lab
+groups: rtc,cair, cara-lab
 default_group: rtc
 email: silvan.quax@radboudumc.nl
 office: Route 767, Room 27

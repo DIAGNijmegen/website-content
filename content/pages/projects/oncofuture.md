@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/oncology.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Niels Rocholl, Jan Tagscherer, Rianne Weber, Alessa Hering, Mathias Prokop
 description: Improving tumor follow-up assessment
 bibkeys: 

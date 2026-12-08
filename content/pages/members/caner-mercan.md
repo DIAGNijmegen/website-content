@@ -7,7 +7,7 @@ active: no
 email: caner.mercan@radboudumc.nl
 office: Route 812, room 2.39
 type: phd
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 linkedin: https://nl.linkedin.com/in/caner-mercan-03488389
 scholar: https://scholar.google.com/citations?user=1G7g0jQAAAAJ

@@ -7,7 +7,7 @@ active: no
 email: sven-patrik.hallsjo@radboudumc.nl
 office: Route 812, room 2.39 
 type: phd 
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology
 linkedin: https://www.linkedin.com/in/patrikhallsjo/
 scholar: https://scholar.google.com/citations?user=0q_jaHYAAAAJ&hl=sv

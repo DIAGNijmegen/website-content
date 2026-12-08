@@ -4,7 +4,7 @@ finished: yes
 type: general
 picture: projects/oncology.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Bram van Ginneken, Mathias Prokop, Matthieu Rutten, Luuk Boulogne, Alessa Hering, Ernst Scholten
 description: Oncology patients receive many CT scans and reporting those scans is time-consuming and difficult. We develop tools to speed up and improve this process.
 bibkeys: Hump18, Hump20

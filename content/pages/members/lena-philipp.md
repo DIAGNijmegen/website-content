@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lena_Philipp.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: lena.philip@radboudumc.nl
 office: Route 767, Room 25
 type: phd

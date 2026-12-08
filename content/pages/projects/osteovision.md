@@ -4,7 +4,7 @@ finished: false
 type: general
 description: Developing AI methods to reveal patient-specific patterns in bone tissue organization and healing.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Gerry Koons, Geert Litjens
 bibkeys: Koon25

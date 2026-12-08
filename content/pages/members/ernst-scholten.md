@@ -4,8 +4,8 @@ template: people-single
 picture: people/Ernst_Scholten.jpg
 position: Senior Researcher
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: ernst.scholten@radboudumc.nl
 office: Route 767, Room 35
 Telephone: +31 24 3655792

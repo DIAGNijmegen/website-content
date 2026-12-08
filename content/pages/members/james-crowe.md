@@ -4,7 +4,7 @@ template: people-single
 picture: people/James_Crowe.png
 position: Research Software Engineer 
 active: yes 
-groups: diag, rtc
+groups: cair, rtc
 default_group: rtc 
 email: James.Crowe@radboudumc.nl 
 office: 

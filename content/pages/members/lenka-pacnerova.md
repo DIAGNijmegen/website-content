@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lenka_pacnerova.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: Lenka.Pacnerova@radboudumc.nl
 office: 
 type: phd

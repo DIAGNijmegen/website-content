@@ -2,8 +2,8 @@ title: Pathology
 finished: false
 picture: projects/Prostate3_2_1.png
 template: research-single
-groups: diag
-position_group: diag
+groups: cair
+position_group: cair
 description: The Computational Pathology Group develops, validates and deploys novel medical image analysis methods based on deep learning technology.
 projects: airat, aiscap, antoni, big-picture, commitment, dalphin, deep-derma, diaggraft, ignite, imagio-hhgm, osteovision, pathrad-fusion, unic
 

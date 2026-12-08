@@ -4,8 +4,8 @@ template: people-single
 picture: people/Lars_Leijten_2.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: lars.leijten@radboudumc.nl
 office: Route 767
 type: phd

@@ -4,8 +4,8 @@ template: people-single
 picture: people/Vilma_Bozgo.jpg
 position: PhD Candidate
 active: yes
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 email: vilma.bozgo@radboudumc.nl
 office: 
 type: phd

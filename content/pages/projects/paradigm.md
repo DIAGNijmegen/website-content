@@ -5,7 +5,7 @@ date: 2022-07-26
 type: general
 picture: projects/paradigm.jpg
 template: project-single
-groups: diag, rtc
+groups: cair, rtc
 people: Keelin Murphy, Bram van Ginneken, Tessa Meuleman, Marc Spaanderman, Ward Hendrix
 description: Determining the diagnostic potential of 3D ultrasound images acquired in the first trimester of pregnancy and analyzed with Artificial Intelligence
 bibkeys:

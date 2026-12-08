@@ -4,7 +4,7 @@ template: people-single
 picture: people/Mart_van_Rijthoven.jpg
 position: PhD Candidate
 active: yes
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 email: mart.vanrijthoven@radboudumc.nl
 office: Route 812, room 2.39

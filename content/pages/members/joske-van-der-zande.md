@@ -4,8 +4,8 @@ template: people-single
 picture: people/Joske_van_der_zande.jpg 
 position: PhD Candidate 
 active: yes 
-groups: diag, cara-lab
-default_group: diag 
+groups: cair, cara-lab
+default_group: cair 
 email: Joske.VanDerZande@Radboudumc.nl 
 office: Route 616, CARA Lab 
 type: phd 

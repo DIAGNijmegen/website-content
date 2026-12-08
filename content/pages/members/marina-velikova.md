@@ -3,8 +3,8 @@ name: Marina Velikova
 picture: people/default_member_image.jpg
 position: 
 active: no
-groups: diag
-default_group: diag
+groups: cair
+default_group: cair
 linkedin: https://www.linkedin.com/in/marina-velikova?originalSubdomain=nl
 office: 
 type: 

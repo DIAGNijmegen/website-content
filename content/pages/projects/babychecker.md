@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/babychecker.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Sofía Sappia, Thomas van den Heuvel, Keelin Murphy, Bram van Ginneken, Chris de Korte, Jeroen van Dillen, Esther Sikkel
 description: Artificial Intelligence for obtaining and analyzing prenatal ultrasound in low-resource settings. 
 bibkeys:Heuv17a, Heuv18, Heuv18a, Heuv19a, Heuv18b, Schi20

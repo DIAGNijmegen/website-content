@@ -3,7 +3,7 @@ title_long: Deep learning for improved detection of premalignant lesions in the 
 finished: false 
 picture: projects/STIC.png
 template: project-single
-groups: pathology, diag
+groups: pathology,cair
 default_group: pathology 
 people: Joep Bogaerts, John-Melle Bokhorst, Jeroen van der Laak, Michiel Simons, Joanne de Hullu, Laura Galvez Jimenez, Anouk Bouwmeester, Lotte Laan
 description: The aim of STIC is to improve the diagnostics of precursor lesions to high grade serous carcinoma (HGSC), the most common and lethal form of ovarian cancer. 

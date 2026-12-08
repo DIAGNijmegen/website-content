@@ -4,7 +4,7 @@ finished: false
 type: general
 picture: projects/solace-plus-logo.jpg
 template: project-single
-groups: diag
+groups: cair
 people: Colin Jacobs, Steven Schalekamp, Noa Antonissen, Mathias Prokop, Erik van der Heijden, Wouter van Geffen
 description: Strengthening the screening of lung cancer in Europe - Pilots, Learning, Uptake and Sustainability
 bibkeys: 

@@ -4,7 +4,7 @@ finished: false
 type: general
 description: The AIRAT project aims to validate and implement AI for mitosis counting in routine pathology practice.
 template: project-single
-groups: diag, pathology
+groups: cair, pathology
 default_group: pathology
 people: Jeroen van der Laak, Maschenka Balkenhol, Valerie Dechering, Daan Geijs, Milda Poceviciute, Michel Doré
 
