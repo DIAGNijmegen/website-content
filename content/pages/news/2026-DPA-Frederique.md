@@ -2,7 +2,7 @@ title: Frédérique Meeuwsen awarded inaugural DPA research grant
 date: 2026-12-07
 description: Frédérique Meeuwsen received DPA research grant for her project 'From algorithm to clinical utility: generating real-world evidence for diagnostic AI in a computational pathology living lab'.
 picture: news/2026-dpa-frederique.png
-groups: diag, cpg
+groups: diag, pathology
 
 We are delighted to announce that [member/frederique-meeuwsen] has been awarded the **Digital Pathology Association (DPA) Real-World Evidence & Computational Pathology Research Grant**.
  
