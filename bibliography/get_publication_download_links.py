@@ -110,13 +110,13 @@ def get_publication_page_url(bibkey, sleep_time=5):
 
 
 # DOWNLOAD LATEST VERSION OF DIAG BIB AND FULLSTRINGS
-download_bibs = True  # set to True if you want to download the diag.bib and fullstrings.bib
+download_bibs = True  # set to True if you want to download the cair.bib and fullstrings.bib
 
 # DIAG BIB
 diag_bib_raw_url = 'https://raw.githubusercontent.com/DIAGNijmegen/Literature/main/diag.bib'
 r_diag_bib_raw = requests.get(diag_bib_raw_url).text
 if download_bibs:
-    with open("diag.bib", 'w', encoding="utf-8-sig") as file:
+    with open("cair.bib", 'w', encoding="utf-8-sig") as file:
         file.write(r_diag_bib_raw)
 
 # FULL STRINGS
@@ -127,7 +127,7 @@ if download_bibs:
         file.write(r_fullstrings_raw)
 
 # LOAD BIB FILES
-diag_bib_path = 'diag.bib'  # r'C:\Users\joeyspronck\Downloads\diag.bib'
+diag_bib_path = 'cair.bib'  # r'C:\Users\joeyspronck\Downloads\diag.bib'
 fullstrings_path = 'fullstrings.bib'  # r'C:\Users\joeyspronck\Downloads\fullstrings.bib'
 
 diag_bib = parse_bibtex_file(diag_bib_path, fullstrings_path)

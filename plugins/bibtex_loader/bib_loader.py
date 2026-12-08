@@ -1,5 +1,5 @@
 """
-This plugin writes the md files for each publication found in bib_file (diag.bib by default)
+This plugin writes the md files for each publication found in bib_file (cair.bib by default)
 It writes the output in 'out_dir'
 
 
@@ -16,7 +16,7 @@ def load_json2dict(json_path):
     else:
         json_data = {}
     return json_data
-    
+
 
 def load_bibkeys(generator):
 

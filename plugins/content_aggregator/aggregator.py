@@ -18,8 +18,8 @@ DIAG_WEBSITE_URLS = {}
 # Sites can save their profile pages using different patterns so we need to collect these
 MEMBER_FILE_PATTERN = {}
 
-for website in ['website-rtc', 'website-ai-for-health', 'website-diag', 'website-pathology', 'website-rse', 'website-cara-lab']:
-    
+for website in ['website-rtc', 'website-ai-for-health', 'website-cair', 'website-pathology', 'website-rse', 'website-cara-lab']:
+
     website_config = importlib.import_module(f'{website}.pelicanconf')
     publish_config = importlib.import_module(f'{website}.publishconf')
     identifier = website[8:]
@@ -108,12 +108,12 @@ def parse_content_file(type, filename, tags, content):
                 url = MEMBER_FILE_PATTERN[group].format(slug=filename)
             else:
                 url = CONTENT_TYPES[type]['url'].format(slug=filename)
-            
+
             data['url_groups'][group] = f"{DIAG_WEBSITE_URLS[group]}/{url}"
 
         # Store the default absolute link to a page, always based on the default website's url.
         data['url'] = f"{data['url_groups'][data['default_group']]}"
-        
+
         data['group_name'] = DIAG_WEBSITES_NAMES[data['default_group']]
     else:
         print(f"Could not set url for {type} page as default group has no url ({data['default_group']}).")
@@ -170,9 +170,9 @@ def load_content(generator):
     # Custom loader for external member data
     generator.context['EXTERNAL_PEOPLE_DATA'] = parse_external_member_data()
 
-    # Set the links to all the diag websites
+    # Set the links to all the cair websites
     generator.context['DIAG_WEBSITE_URLS'] = DIAG_WEBSITE_URLS
-    generator.context['DIAG_WEBSITE_NAMES'] = DIAG_WEBSITES_NAMES 
-    
+    generator.context['DIAG_WEBSITE_NAMES'] = DIAG_WEBSITES_NAMES
+
 def register():
     signals.generator_init.connect(load_content)

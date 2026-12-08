@@ -8,7 +8,7 @@ people: Mart van Rijthoven, Maschenka Balkenhol, Jeroen van der Laak, Francesco 
 bibkeys: Rijt21a
 openseadragon: true
 
-HookNet algorithm for the segmentation of histopathology breast tissue including ductal carcinoma in situ, invasive ductal carcinoma, invasive lobular carcinoma, non-malignant epithelium, fat and other breast tissue. 
+HookNet algorithm for the segmentation of histopathology breast tissue including ductal carcinoma in situ, invasive ductal carcinoma, invasive lobular carcinoma, non-malignant epithelium, fat and other breast tissue.
 
 1. [Online examples](#examples)
 2. [More information](#info)
@@ -19,7 +19,7 @@ HookNet algorithm for the segmentation of histopathology breast tissue including
 </figure>
 
 
-[member/mart-van-rijthoven, group: diag]
+[member/mart-van-rijthoven, group: cair]
 
 <a name="examples"></a>
 ## Online examples
@@ -180,7 +180,7 @@ function loadDzi() {
       id: "openseadragon1",
       prefixUrl: "https://assets.diagnijmegen.nl/dzi/images/",
       tileSources: "https://assets.diagnijmegen.nl/dzi/hooknet/dcis/dcis_image_color.dzi"
-     
+
   });
 
   viewer1.addTiledImage({
@@ -199,7 +199,7 @@ function loadDzi() {
       index: 3,
       opacity: 0.0
   });
- 
+
 
   viewer2 = OpenSeadragon({
       id: "openseadragon2",
@@ -227,7 +227,7 @@ viewer3 = OpenSeadragon({
       id: "openseadragon3",
       prefixUrl: "https://assets.diagnijmegen.nl/dzi/images/",
       tileSources: "https://assets.diagnijmegen.nl/dzi/hooknet/idc/idc_image_color.dzi"
-     
+
   });
 
   viewer3.addTiledImage({
@@ -246,7 +246,7 @@ viewer3 = OpenSeadragon({
       index: 3,
       opacity: 0.0
   });
- 
+
 
   viewer4 = OpenSeadragon({
       id: "openseadragon4",

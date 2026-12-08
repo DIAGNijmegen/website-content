@@ -11,7 +11,7 @@ if [ $# -eq 2 ]; then
 elif [ $# -eq 1 ]; then
     cd /home/user/website-content
     echo "Going to initialize website from local volume: $1"
-    echo 
+    echo
 else
     echo "Incorrect number of command line arguments provided"
     exit 0
@@ -21,11 +21,11 @@ echo "Going to clone Literature repository..."
 rm -r docker/literature_repository
 git clone https://github.com/DIAGNijmegen/Literature.git docker/literature_repository
 echo "Done cloning."
-cp docker/literature_repository/diag.bib content/diag.bib
+cp docker/literature_repository/cair.bib content/cair.bib
 cp docker/literature_repository/fullstrings.bib content/fullstrings.bib
 rm -r docker/literature_repository
 python ./bibliography/bibparser.py
-echo "Done with bibparser.py" 
+echo "Done with bibparser.py"
 
 # Execute copy content script.
 LOCAL=1 WEBSITE=website-"${1}" sh ./copy_content.sh
