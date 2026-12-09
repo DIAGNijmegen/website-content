@@ -5,7 +5,7 @@ template: research-single
 groups: diag
 position_group: diag
 description: Pelvic image analysis explores the use of imaging AI to support and improve diagnosis and intervention
-projects: ai4adhesion, ai4imageguidedintervention, procancer, healthyai
+projects: ai4adhesion, ai4imageguidedintervention, procancer, healthyai, picus
 finished_projects: prostateradiology, pancaim
 people: Henkjan Huisman, Anindo Saha, Stan Noordman, Joeran Bosma, Romain André, Vilma Bozgo, Tiago Coelho, Fabian Hoitsma, Joel Jacob Tomson, Floor van Leeuwen, Mikki Hendriks
 
