@@ -1,6 +1,6 @@
 title: PhD Position on Multimodal and Agentic AI Systems for Precision Prostate Cancer Care
 groups: diag
-closed: false
+closed: true
 type: general 
 people: Anindo Saha, Henkjan Huisman, Jurgen Fütterer
 template: vacancy-single
