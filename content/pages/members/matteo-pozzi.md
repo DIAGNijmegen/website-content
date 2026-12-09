@@ -10,4 +10,4 @@ email: mat.poz96@gmail.com
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Matteo Pozzi was a visiting researcher at DIAG/CPG, working on exploring the role of TILs in ductal carcinoma in situ via deep learning.

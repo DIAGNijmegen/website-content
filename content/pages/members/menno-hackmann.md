@@ -11,4 +11,4 @@ office: Route 812, room 2.39
 type: tech
 linkedin: https://www.linkedin.com/in/menno-hackmann-70056a176/
 
-This person is no longer working at DIAG.
+Menno Hackmann was a bachelor student and research technician at DIAG/CPG, initially working on the correlation of lymphocyte distance to tumor cells and prostate cancer recurrence.

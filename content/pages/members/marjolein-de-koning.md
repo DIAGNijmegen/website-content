@@ -9,4 +9,4 @@ default_group: pathology
 email: marjolein.r.dekoning@radboudumc.nl
 type: student-assistant
 
-This person is no longer working at DIAG.
+Marjolein de Koning was a student assistant at DIAG/CPG, working on contributing to the HEREDITARY project by making annotations.

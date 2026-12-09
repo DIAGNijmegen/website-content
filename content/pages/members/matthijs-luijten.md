@@ -11,4 +11,4 @@ linkedin: https://www.linkedin.com/in/matthijsluijten/
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Matthijs Luijten was a master student at DIAG/CPG, working on automatically analyzing the progression of White Matter Hyperintensities (WMH).

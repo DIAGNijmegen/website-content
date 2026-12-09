@@ -10,4 +10,4 @@ email: manuela.bergau@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Manuela Bergau was a master student at DIAG, working on natural language processing of radiology reports for lesion detection.

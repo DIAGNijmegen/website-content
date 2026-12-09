@@ -10,4 +10,4 @@ type: student
 email: Lotte.vanZwol@radboudumc.nl
 office:
 
-This person is no longer working at DIAG.
+Lotte van Zwol was a bachelor student at DIAG/CPG, working on optimizing the segmentation model for kidney transplant biopsies, aiming to automatically quantify inflammation in different tissue compartments.

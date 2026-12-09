@@ -10,4 +10,4 @@ email: maud.wekking@radboudumc.nl
 office: Route 812, room 2.39
 type: tech
 
-This person is no longer working at DIAG.
+Maud Wekking was a research technician at DIAG/CPG, working on supporting the group by tissue processing, performing the (immuno)histochemical stainings and digitizing the glass slides into whole-slide images.

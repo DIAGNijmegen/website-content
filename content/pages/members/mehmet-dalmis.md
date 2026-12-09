@@ -11,4 +11,4 @@ office: Route 767
 type: phd
 linkedin: http://www.linkedin.com/pub/mehmet-ufuk-dalmis/6/863/545
 
-This person is no longer working at DIAG.
+Mehmet Dalmis was a PhD candidate at DIAG, working on multimodal imaging for breast cancer, automated analysis of DCE MR images of the breast tissue and the relation between contrast agent uptake kinetics of the breast tissue and histopathology obtained from specimen x-rays and digital pathology.

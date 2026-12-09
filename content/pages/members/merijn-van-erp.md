@@ -12,4 +12,4 @@ type: tech
 check_staff: Jeroen van der Laak
 check_date: 2026-05-01
 
-This person is no longer working at DIAG.
+Merijn van Erp was a scientific programmer at DIAG/CPG, working on providing general support for automated image analysis projects.

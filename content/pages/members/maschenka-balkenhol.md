@@ -14,4 +14,4 @@ linkedin: http://www.linkedin.com/in/maschenkabalkenhol
 scholar: https://scholar.google.com/citations?user=t1bV91AAAAAJ
 researcherid: https://www.researchgate.net/profile/Maschenka_Balkenhol
 
-This person is no longer working at DIAG.
+Maschenka Balkenhol was a PhD candidate, pathologist and postdoctoral researcher at DIAG/CPG, initially working on 'tissue-based biomarker assessment for predicting prognosis of triple negative breast cancer: the additional value of artificial intelligence', and later on validation studies on automated breast cancer grading and prognosis.

@@ -10,4 +10,4 @@ email: martijn.schilpzand@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Martijn Schilpzand was a master student at DIAG, working on automated prenatal ultrasound screening, focusing mainly on automatic detection of the location of the placenta.

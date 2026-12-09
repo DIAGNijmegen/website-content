@@ -9,4 +9,4 @@ active: no
 default_group: diag 
 office: Route 616, CARA Lab
 
-This person is no longer working at DIAG.
+Luuk van Heijst was a master student at DIAG, working on the presence of jigsaw artifacts in OCT images, and the relation with angiographic findings.

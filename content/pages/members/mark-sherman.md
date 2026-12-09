@@ -11,4 +11,4 @@ office: Route 812, room 2.18
 type: student
 scholar: https://scholar.google.com/citations?hl=nl&user=elFs3mIAAAAJ
 
-This person is no longer working at DIAG.
+Mark E. Sherman was a visiting professor at DIAG/CPG, working on interdisciplinary research to discover risk factors, markers and mechanisms that predict the development and prognosis of women’s cancers.

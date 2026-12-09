@@ -10,4 +10,4 @@ email: ludo.vanalst@radboudumc.nl
 office: Route 812, room 2.39
 type: student
 
-This person is no longer working at DIAG.
+Ludo van Alst was a master student at DIAG/CPG, working on the detection and classification of Wilms tumors.

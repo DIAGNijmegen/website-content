@@ -10,4 +10,4 @@ email: marjolijn.denboer@radboudumc.nl
 office: Route 812, room 2.39
 type: student
 
-This person is no longer working at DIAG.
+Marjolijn den Boer was a master student at DIAG/CPG, working on automated structure segmentation and lymphocyte detection in kidney transplant whole slide images using a convolutional neural network.

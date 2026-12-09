@@ -11,4 +11,4 @@ office: Route 812, room 3.42
 type: student-assistant
 linkedin: https://www.linkedin.com/in/mariambaghdady/
 
-This person is no longer working at DIAG.
+Mariam Baghdady was a student assistant at DIAG/CPG.

@@ -12,4 +12,4 @@ linkedin: https://www.linkedin.com/in/lucevers/
 scholar: https://scholar.google.com/citations?user=bl3ZeUQAAAAJ&hl=nl&oi=ao
 type: faculty
 
-This person is no longer working at DIAG.
+Luc Evers was a scientific researcher at DIAG, leading the AI for Parkinson lab (https://icai.ai/icai-labs/ai-for-parkinson), a multidisciplinary research group combining neurology and AI research to create remote monitoring tools for people with Parkinson’s disease.

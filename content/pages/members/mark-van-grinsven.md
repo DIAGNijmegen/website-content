@@ -9,4 +9,4 @@ default_group: diag
 type: phd
 linkedin: https://www.linkedin.com/in/mark-van-grinsven/
 
-This person is no longer working at DIAG.
+Mark van Grinsven was a PhD candidate at DIAG, working on automated analysis of retinal images for detection of age-related macular degeneration and diabetic retinopathy.

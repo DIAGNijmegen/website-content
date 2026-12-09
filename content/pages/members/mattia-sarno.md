@@ -12,4 +12,4 @@ office:
 check_staff: Jeroen van der Laak
 check_date: 2026-09-01
 
-This person is no longer working at DIAG.
+Mattia Sarno was a visiting researcher at DIAG/CPG, working on the problem of distribution shift in machine learning applications for histopathological image analysis.

@@ -11,4 +11,4 @@ office: Route 812, room 2.39
 type: student
 linkedin: http://linkedin.com/in/maxime-sülter-14015b19a
 
-This person is no longer working at DIAG.
+Maxime Sülter was a bachelor student at DIAG/CPG, working on the predictive value of immunomarkers in neoadjuvant chemotherapy for breast cancer. 

@@ -13,4 +13,4 @@ type: tech
 linkedin: https://www.linkedin.com/in/marcoamarra/
 scholar: https://scholar.google.com/citations?user=sTWiaJ8AAAAJ
 
-This person is no longer working at DIAG.
+Marco Marra was a research software engineer at DIAG, working on on [CIRRUS Lung Screening](https://rse.diagnijmegen.nl/software/cirruslungs/), a workstation for lung cancer screening research, and the development of [CIRRUS](https://rse.diagnijmegen.nl/software/cirrus/) and [Grand-challenge.org](https://rse.diagnijmegen.nl/software/grand-challenge/).

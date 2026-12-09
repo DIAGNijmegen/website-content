@@ -12,4 +12,4 @@ type: student
 check_staff: Sebastiaan Ram
 check_date: 2026-07-01
 
-This person is no longer working at DIAG.
+Lotte Schoneveld was a bachelor student at DIAG/CPG, workikng on investigating and comparing different reasoning segmentation approaches currently applied to digital pathology and general computer vision.

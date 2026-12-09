@@ -11,4 +11,4 @@ office: Route 812, room 3.42
 type: student-assistant
 linkedin: https://www.linkedin.com/in/luca-meesters-683780151/
 
-This person is no longer working at DIAG.
+Luca Meesters was a student assistant at DIAG/CPG.

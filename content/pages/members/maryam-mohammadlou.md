@@ -10,4 +10,4 @@ email: maryam.mohammadlou@tuni.fi
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Maryam Mohammadlou was a visiting researcher at DIAG/CPG.

@@ -12,4 +12,4 @@ office:
 linkedin: https://www.linkedin.com/in/megan-schuurmans-009620b3/
 type: phd
 
-This person is no longer working at DIAG.
+Megan Schuurmans was a PhD candidate at DIAG/CPG, working on the PANCAIM project: machine learning for pancreatic cancer across pathology, radiology and genetics.

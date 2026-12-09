@@ -10,4 +10,4 @@ email: mar.navarro@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Mar Navarro Padilla was a master student at DIAG, working on developing a deep learning algorithm for automated detection and grading of hip osteoarthritis.

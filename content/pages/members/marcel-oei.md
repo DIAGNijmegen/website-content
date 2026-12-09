@@ -12,4 +12,4 @@ type: phd
 telephone: +31 24 3652282
 linkedin: https://www.linkedin.com/in/marcel-oei-bb2a3a10/
 
-This person is no longer working at DIAG.
+Marcel Oei was a PhD candidate at DIAG, working on CT and MR perfusion in stroke and in head and neck oncology.

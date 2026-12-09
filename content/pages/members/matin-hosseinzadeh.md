@@ -13,4 +13,4 @@ type: phd
 linkedin: https://www.linkedin.com/in/matinhosseinzadeh/
 scholar: https://scholar.google.com/citations?user=2PmpIMUAAAAJ&hl=en
 
-This person is no longer working at DIAG.
+Matin Hosseinzadeh was a PhD candidate at DIAG, working on computer-aided diagnosis of prostate cancer in multiparametric MRI using deep neural networks.

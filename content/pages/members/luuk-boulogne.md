@@ -12,4 +12,4 @@ type: phd
 linkedin: http://www.linkedin.com/in/luuk-boulogne-a40632158/
 scholar: https://scholar.google.com/citations?user=gE7RpxIAAAAJ
 
-This person is no longer working at DIAG.
+Luuk Boulogne was a PhD candidate at DIAG, working on automated prediction of the effects of a lobectomy on a patient's lung function.
