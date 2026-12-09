@@ -5,7 +5,7 @@ picture: projects/picus.png
 template: project-single
 groups: diag
 default_group: diag
-people: Fabian Hoitsma, Kevin van den Tillaart, Henkjan Huisman, Michiel Sedelaar
+people: Fabian Hoitsma, Henkjan Huisman, Michiel Sedelaar
 description: PICUS aims to develop AI for multiparametric ultrasound to predict the presence, location and aggressiveness of prostate cancer.
 bibkeys:
 type: normal
