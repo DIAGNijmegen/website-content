@@ -11,4 +11,4 @@ office: Route 616, CARA Lab
 email: noah.hoogenboom@radboudumc.nl
 linkedin: https://www.linkedin.com/in/noah-hoogenboom/
 
-This person is no longer working at DIAG.
+Noah Hoogenboom was a student assistant at DIAG, supporting AI-driven projects for the automated analysis of intracoronary OCT images.

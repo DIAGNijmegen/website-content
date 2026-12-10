@@ -12,4 +12,4 @@ type: phd
 linkedin: https://www.linkedin.com/in/niels-van-nistelrooij-60466a1b3/
 scholar: https://scholar.google.com/citations?user=yvTNi_0AAAAJ&hl=en&oi=ao
 
-This person is no longer working at DIAG.
+Niels van Nistelrooij was a PhD candidate at DIAG, working on deep learning for dentistry and oral and maxillofacial surgery.

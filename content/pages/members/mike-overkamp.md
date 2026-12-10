@@ -11,4 +11,4 @@ office: Route 767, Room 2.25
 telephone:
 type: tech
 
-This person is no longer working at DIAG.
+Mike Overkamp was a research software engineer at DIAG.

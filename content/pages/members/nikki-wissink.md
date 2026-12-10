@@ -11,4 +11,4 @@ office: Route 812, room 3.42
 type: student-assistant
 linkedin: https://www.linkedin.com/in/nikki-wissink-32a8a3ab
 
-This person is no longer working at DIAG.
+Nikki Wissink was a student assistant at DIAG/CPG, working on annotations for various projects that run within this department and thereby supporting many PhD students in their projects.

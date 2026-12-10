@@ -10,4 +10,4 @@ email: Merlijn.Hilberink@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Merlijn Hilberink was a bachelor student at DIAG, working on automated detection of lung lesions on CT scans using the nnDetection framework.

@@ -8,4 +8,4 @@ groups: diag, pathology
 default_group: pathology
 type: student
 
-This person is no longer working at DIAG.
+Natalie Klubickova was a visiting researcher at DIAG/CPG, working on building and assessing the performance of various AI models, mainly focusing on preparation and manual annotation of training cases.

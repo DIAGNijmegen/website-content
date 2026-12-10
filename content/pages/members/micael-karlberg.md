@@ -11,4 +11,4 @@ office: CMIV, Linköping University
 type: phd
 linkedin: https://www.linkedin.com/in/micaelkarlberg/?originalSubdomain=uk
 
-This person is no longer working at DIAG.
+Micael Karlberg was a postdoctoral researcher at DIAG/CPG, working on tumor detection in whole-slide images using deep learning.

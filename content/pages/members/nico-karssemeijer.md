@@ -13,4 +13,4 @@ type: faculty
 linkedin: https://www.linkedin.com/in/nico-karssemeijer-34685590/
 scholar: https://scholar.google.com/citations?user=ca7SqLQAAAAJ
 
-This person is no longer working at DIAG.
+Nico Karssemeijer was a faculty member of DIAG and professor of computer-aided diagnosis.

@@ -11,4 +11,4 @@ office:
 type: student
 linkedin: https://nl.linkedin.com/in/misja-zippelius-3bb173207
 
-This person is no longer working at DIAG.
+Misja Zippelius was a master student at DIAG, working on evaluating different architectures for MRI image quality analysis.

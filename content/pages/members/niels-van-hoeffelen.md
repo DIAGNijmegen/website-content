@@ -15,4 +15,4 @@ publons:
 orcid: 
 linkedin: https://www.linkedin.com/in/niels-van-hoeffelen-b0554020a/
 
-This person is no longer working at DIAG.
+Niels van Hoeffelen was a master student at DIAG, working on few-shot learning for medical image segmentation.

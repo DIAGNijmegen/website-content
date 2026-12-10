@@ -15,4 +15,4 @@ publons:
 orcid: 
 linkedin: https://www.linkedin.com/in/md-imran-hossain-23721812a/
 
-This person is no longer working at DIAG.
+Mohammad Imran Hossain was a master student at DIAG, working on real-time MR image reconstruction using deep learning.

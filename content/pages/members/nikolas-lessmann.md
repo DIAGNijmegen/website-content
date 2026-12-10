@@ -13,4 +13,4 @@ telephone: +31 24 3616708
 linkedin: https://www.linkedin.com/in/nikolas-lessmann-231758105/
 scholar: https://scholar.google.com/citations?user=BBieKT4AAAAJ
 
-This person is no longer working at DIAG.
+Nikolas Lessmann was a tenure track researcher in DIAG, leading the research group on musculoskeletal image analysis with machine learning and artificial intelligence.

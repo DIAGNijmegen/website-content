@@ -14,4 +14,4 @@ linkedin: https://www.linkedin.com/in/midas-meijs/
 scholar: https://scholar.google.nl/citations?user=RomFCTIAAAAJ&hl=nl&oi=ao 
 researcherid: https://publons.com/researcher/R-4681-2019/
 
-This person is no longer working at DIAG.
+Midas Meijs was a PhD candidate at DIAG, working on computer-aided diagnosis in acute stroke.

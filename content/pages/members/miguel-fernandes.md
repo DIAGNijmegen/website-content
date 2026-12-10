@@ -9,4 +9,4 @@ default_group: diag
 email: miguel.fernandes@radboudumc.nl
 type: phd
 
-This person is no longer working at DIAG.
+Miguel Fernandes was a PhD candidate at DIAG, working on the analysis of cardiac toxicity associated to lung cancer radiotherapy with deep learning techniques.

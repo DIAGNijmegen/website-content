@@ -10,4 +10,4 @@ email: michel.botros@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Michel Botros was a master student at DIAG, working on compression fracture detection in CT scans of patients with osteoporosis.

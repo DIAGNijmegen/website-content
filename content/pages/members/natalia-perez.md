@@ -9,4 +9,4 @@ default_group: pathology
 email: napegar@htech.upv.es
 type: student
 
-This person is no longer working at DIAG.
+Natalia Pérez was a visiting researcher at DIAG/CPG, working on implementing different anomaly detection methods on a dataset with dangerous skin diseases.

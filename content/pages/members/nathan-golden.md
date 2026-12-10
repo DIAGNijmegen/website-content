@@ -15,4 +15,4 @@ publons:
 orcid: 
 linkedin:
 
-This person is no longer working at DIAG.
+Nathan Golden was a master student at DIAG, working on pseudo-label selection methods that can be used for improved performance in semi-supervised learning.

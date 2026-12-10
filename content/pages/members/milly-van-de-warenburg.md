@@ -11,4 +11,4 @@ office: Route 812, room 3.42
 type: student-assistant
 linkedin: https://www.linkedin.com/in/millyvandewarenburg
 
-This person is no longer working at DIAG.
+Milly van de Warenburg was a student assistant at DIAG/CPG, assisting varying research projects for the group by making annotations and preparing slides for digitization.

@@ -9,4 +9,4 @@ default_group: pathology
 type: postdoc
 email: m.poceviciute@gmail.com
 
-This person is no longer working at DIAG.
+Milda Pocevičiūtė was a postdoctoral researcher at DIAG/CPG, working on investigating ways to adapt a commercially available software solution for mitosis counting to new organs and tissues.

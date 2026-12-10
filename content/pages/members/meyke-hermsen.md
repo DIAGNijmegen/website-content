@@ -13,4 +13,4 @@ linkedin: https://www.linkedin.com/in/meykehermsen/
 scholar: https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=author%3A%22Meyke+Hermsen%22&oq=
 researcherid: https://orcid.org/0000-0002-2531-7077
 
-This person is no longer working at DIAG.
+Meyke Hermsen was a PhD candidate at DIAG/CPG, working on deep learning applications for renal transplant pathology.

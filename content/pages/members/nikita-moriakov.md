@@ -11,4 +11,4 @@ office: Route 767, Room 27
 type: phd
 telephone: +31 24 3614539
 
-This person is no longer working at DIAG.
+Nikita Moriakov was a postdoctoral researcher at DIAG, working on the IBSCREEN and MR Brain projects.

@@ -10,4 +10,4 @@ email: niels.vandenhork@radboudumc.nl
 office: 
 type: student
 
-This person is no longer working at DIAG.
+Niels van den Hork was a master student at DIAG/CPG, working on a model for the differentiation of STIC lesions from normal fallopian tube epithelium.

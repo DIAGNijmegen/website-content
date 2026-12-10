@@ -10,4 +10,4 @@ email: myrthe.vandeven@radboudumc.nl
 office: Route 812, room 3.42
 type: student-assistant
 
-This person is no longer working at DIAG.
+Myrthe van de Ven was a student assistant at DIAG/CPG, assisting PhD students in various projects by preparing slides for digitization and making annotations.

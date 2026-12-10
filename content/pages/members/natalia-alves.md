@@ -12,4 +12,4 @@ type: phd
 linkedin: https://www.linkedin.com/in/nataliacalves/
 scholar: https://scholar.google.com/citations?user=vZ3mCXwAAAAJ&hl=en
 
-This person is no longer working at DIAG.
+Natália Alves was a PhD candidate at DIAG, working on the PANCAIM project: machine learning for pancreatic cancer across pathology, radiology and genetics, where she focused on deep learning in radiology applications.

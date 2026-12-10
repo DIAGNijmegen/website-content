@@ -15,4 +15,4 @@ orcid: https://orcid.org/0000-0003-4100-916X
 researcherid: http://www.researcherid.com/rid/AAC-7227-2021
 linkedin: https://www.linkedin.com/in/mkok
 
-This person is no longer working at DIAG.
+Michel Kok was a PhD candidate at DIAG, working on bone metastases detection and quantification in CT images.

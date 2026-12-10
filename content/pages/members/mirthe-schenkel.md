@@ -9,4 +9,4 @@ active: no
 default_group: diag 
 office: Route 616, CARA Lab
 
-This person is no longer working at DIAG.
+Mirthe Schenkel was a master student at DIAG, working on the description of the ORANGE registry, and the relation between performance of pre- and post PCI OCT-imaging on the presence of vulnerable plaque.
