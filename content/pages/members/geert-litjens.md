@@ -10,7 +10,7 @@ email: geert.litjens@radboudumc.nl
 office: Route 812, Room 2.18
 telephone:
 show_finished_projects: false
-type: faculty
+type: board
 website: https://geertlitjens.nl/
 linkedin: https://www.linkedin.com/in/geert-litjens
 scholar: https://scholar.google.nl/citations?user=neXK8tMAAAAJ&hl=en

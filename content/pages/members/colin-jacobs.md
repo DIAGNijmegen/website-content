@@ -9,7 +9,7 @@ default_group: cair
 email: colin.jacobs@radboudumc.nl
 office: Route 767, Room 2.30
 telephone: +31 24 3614766
-type: faculty
+type: board
 scholar: http://scholar.google.com/citations?user=afUvm7gAAAAJ
 orcid: https://orcid.org/0000-0003-1180-3805
 researcherid: http://www.researcherid.com/rid/P-6938-2015

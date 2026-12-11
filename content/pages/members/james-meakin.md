@@ -9,7 +9,7 @@ default_group: rse
 email: james.meakin@radboudumc.nl
 office: Route 767, Room 31
 telephone:
-type: faculty
+type: board
 
 James Meakin leads the Research Software Engineering team of the [Diagnostic Image Analysis Group](http://diagnijmegen.nl). The RSE team is part of the [RTC AI](http://rtc.diagnijmegen.nl/), provides tools, advice and training on how to develop scientific software, and is responsible for the translation of algorithms from DIAG to the clinic.
 
