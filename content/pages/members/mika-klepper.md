@@ -10,6 +10,10 @@ email: Mika.Klepper@radboudumc.nl
 office: 
 type: tech
 
-Mika Klepper is a Master’s student in Artificial Intelligence at Radboud University, specializing in the Intelligent Technology track with a focus on Neurotechnology and Healthcare. Starting on September 1st, 2025, he will conduct his thesis research in collaboration with the Computational Pathology group (CPG) at Radboudumc under the supervision of [member/geert-litjens]. His project focuses on the use of foundation models for automated detection of liver hypertrophy in histopathological whole-slide images as part of drug safety studies.
+Mika Klepper is an AI Engineer at the Research Technology Center for Artificial Intelligence (RTC-AI) at Radboudumc, where he focuses on the development and implementation of AI solutions for healthcare and clinical research.
 
-In 2021, he obtained his BSc in Technical Medicine from the University of Twente, The Netherlands. He later completed the first year of the MSc program in Biorobotics at the same university before transitioning to the AI pre-master and Master's program at Radboud University to deepen his expertise in AI for healthcare. His academic background bridges medical and technical disciplines, with interests in medical imaging, computational modeling, and AI applications in clinical diagnostics.
+He obtained his MSc in Artificial Intelligence from Radboud University, specializing in the Intelligent Technology track with a focus on Neurotechnology and Healthcare. During his Master's program, he completed both his research internship and Master's thesis within the Computational Pathology Group (CPG) at Radboudumc under the supervision of [member/geert-litjens]. His research focused on the use of foundation models for automated detection of liver hypertrophy in histopathological whole-slide images as part of drug safety studies, exploring both unsupervised and weakly supervised learning approaches.
+
+In 2021, he obtained his BSc in Technical Medicine from the University of Twente, The Netherlands. He subsequently completed the first year of the MSc program in Biorobotics at the same university before transitioning to Artificial Intelligence at Radboud University to deepen his expertise in AI for healthcare.
+
+His academic and professional background bridges medical and technical disciplines, with interests in medical imaging, machine learning, agentic AI, and the development and deployment of secure and scalable AI solutions in healthcare.
