@@ -10,7 +10,7 @@ email: alessa.hering@radboudumc.nl
 office: Route 767, Room 31
 linkedin: https://www.linkedin.com/in/alessa-hering-930557197/
 scholar: https://scholar.google.com/citations?user=xFdAEu4AAAAJ
-type: faculty
+type: board
 
 Alessa Hering is an Assistant Professor at [Diagnostic Image Analysis Group](http://www.diagnijmegen.nl). Her current research focuses on efficient and accurate tumor follow-up assessment using deep learning. Furthermore, she is interested in the development of deep-learning-based image registration methods.
 
