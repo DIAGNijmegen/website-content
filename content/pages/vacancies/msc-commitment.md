@@ -13,7 +13,7 @@ Breast cancer is the second leading cause of cancer-related deaths in women. The
 
 For TNBC, chemotherapy after surgery (adjuvant chemotherapy) is often an important part of treatment. However, a recent study found that 50% of patients who did not receive systemic chemotherapy remained recurrence-free after 10 years, suggesting that some patients may be able to avoid chemotherapy. Conversely, 23% of patients with HR+/HER2− breast cancer who are considered low risk and do not receive adjuvant chemotherapy develop a recurrence within 10 years.
 
-Furthermore, chemotherapy given before surgery (neoadjuvant chemotherapy) is increasingly used to reduce tumor size and improve prognosis in certain breast cancer subtypes. However, a substantial proportion of patients do not respond to treatment despite experiencing its side effects. Together, these challenges highlight the need for biomarkers that can better predict disease prognosis and treatment response.
+Furthermore, chemotherapy given before surgery (neoadjuvant chemotherapy) is increasingly used to reduce tumor size and improve prognosis in certain breast cancer subtypes. However, a substantial proportion of patients do not respond to treatment despite experiencing its side effects. Together, these challenges highlight the need for biomarkers (measurable features that provide information about a disease) that can better predict disease prognosis and treatment response.
 
 ## The COMMITMENT project
 Three years ago, we launched the [project/commitment] project, aiming to improve treatment decision-making for patients with breast cancer by developing AI-based biomarkers. The project has three main goals:
