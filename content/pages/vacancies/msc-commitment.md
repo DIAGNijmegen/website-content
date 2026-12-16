@@ -2,7 +2,7 @@ title: Predicting breast cancer prognosis and treatment response from histopatho
 groups: diag, pathology
 closed: false
 type: student
-picture: projects/commitment.png
+picture: vacancies/msc-commitment.png
 template: vacancy-single
 people: Carlijn Lems, Francesco Ciompi, Jeroen van der Laak, Frédérique Meeuwsen, Pedro Mateus, Boris de Graaf
 description: Predicting breast cancer prognosis and treatment response from histopathology using AI
