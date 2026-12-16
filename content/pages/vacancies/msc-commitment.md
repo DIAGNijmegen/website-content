@@ -13,14 +13,14 @@ Breast cancer is the second leading cause of cancer-related deaths in women. The
 
 For TNBC, chemotherapy after surgery (adjuvant chemotherapy) is often an important part of treatment. However, a recent study found that 50% of patients who did not receive systemic chemotherapy remained recurrence-free after 10 years, suggesting that some patients may be able to avoid chemotherapy. Conversely, 23% of patients with HR+/HER2− breast cancer who are considered low risk and do not receive adjuvant chemotherapy develop a recurrence within 10 years.
 
-Furthermore, chemotherapy given before surgery (neoadjuvant chemotherapy) is increasingly used to reduce tumor size and even improve prognosis in certain breast cancer subtypes. However, a substantial proportion of patients do not respond to treatment despite experiencing its side effects. Together, these challenges highlight the need for biomarkers that can better predict disease prognosis and treatment response.
+Furthermore, chemotherapy given before surgery (neoadjuvant chemotherapy) is increasingly used to reduce tumor size and improve prognosis in certain breast cancer subtypes. However, a substantial proportion of patients do not respond to treatment despite experiencing its side effects. Together, these challenges highlight the need for biomarkers that can better predict disease prognosis and treatment response.
 
 ## The COMMITMENT project
 Three years ago, we launched the [project/commitment] project, aiming to improve treatment decision-making for patients with breast cancer by developing AI-based biomarkers. The project has three main goals:
 
-- **Treatment de-escalation**: Identify TNBC patients with a low baseline risk of recurrence who may safely forgo adjuvant chemotherapy.
-- **Treatment escalation**: Identify HR+/HER2- patients at an increased risk of recurrence who may benefit from receive adjuvant chemotherapy.
-- **Treatment response prediction**: Distinguish between patients who will versus will not respond to neoadjuvant chemotherapy.
+- Treatment de-escalation: Identify TNBC patients with a low baseline risk of recurrence who may safely forgo adjuvant chemotherapy.
+- Treatment escalation: Identify HR+/HER2- patients at an increased risk of recurrence who may benefit from receive adjuvant chemotherapy.
+- Treatment response prediction: Distinguish between patients who will versus will not respond to neoadjuvant chemotherapy.
 
 At Radboudumc, COMMITMENT is carried out by a multidisciplinary team of AI researchers, pathologists, statisticians, and a project manager. Together, we develop and validate AI models that extract biomarkers from digitized histopathology slides. These models can automate the assessment of established features, such as tumor grade and tumor-infiltrating lymphocytes (TILs), but can also predict patient outcomes directly from histopathology images. An important focus is ensuring that our models are robust and generalizable across different patient cohorts, with the ultimate goal of translating these biomarkers into clinical practice.
 
