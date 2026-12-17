@@ -1,6 +1,6 @@
 title: Universal lesion tracking in whole-body longitudinal CT imaging
 groups: diag
-closed: false
+closed: true
 type: student
 picture: vacancies/lesion_tracking.jpg
 template: vacancy-single
