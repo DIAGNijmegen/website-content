@@ -4,7 +4,7 @@ closed: false
 type: student
 picture: vacancies/msc-commitment.png
 template: vacancy-single
-people: Carlijn Lems, Francesco Ciompi, Jeroen van der Laak, Frédérique Meeuwsen, Pedro Mateus, Boris de Graaf
+people: Carlijn Lems, Francesco Ciompi, Jeroen van der Laak, Frédérique Meeuwsen
 description: Predicting breast cancer prognosis and treatment response from histopathology using AI
 date: 2026-12-16
 
