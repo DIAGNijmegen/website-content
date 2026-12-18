@@ -1,9 +1,4 @@
-
-title: Monthly DIAG News – December 2026
-date: 2026-12-01
-picture: monthly_news.png
-groups: diag
-description: It is the most festive time of the year: The DIAG newsletter! We wish you all happy holidays and we hope to see you all in 2027. 
+title: Monthly DIAG News – December 2026 date: 2026-12-01 picture: monthly_news.png groups: diag description: It is the most festive time of the year: The DIAG newsletter! We wish you all happy holidays and we hope to see you all in 2027. 
 ## PI-CAI Benchmark
 
 The PI-CAI team published its [first independent benchmark report](https://zenodo.org/records/24552810 "https://zenodo.org/records/24552810"), evaluating Siemens Healthineers’ prostate cancer detection AI. Other commercial developers have since expressed interest in having their AI systems independently evaluated, marking an important step towards transparent and standardized evaluation of clinical AI.
