@@ -1,6 +1,6 @@
 title: Monthly DIAG News – December 2026 
 date: 2026-12-01 
-picture: news/monthly_news.png 
+picture: news/monthly_news2.png
 groups: diag 
 description: It is the most festive time of the year: The DIAG newsletter! We wish you all happy holidays and we hope to see you all in 2027. 
 
@@ -10,7 +10,7 @@ The PI-CAI team published its [first independent benchmark report](https://zenod
 
 ## DIAG at RSNA 2026
 
-At RSNA 2026 in Chicago, DIAG researchers presented their latest work on AI for prostate and pancreatic cancer. [member/Tiago-Coelho] presented research on prostate MRI segmentation across global populations and automated image quality assessment, while [Vilma-Bozgo] introduced a framework for monitoring AI performance after clinical deployment. [member/Fabian-Hoitsma] explored foundation models for lesion reidentification during MRI-guided prostate biopsies. [member/Tijme-deHaas] presented how AI and radiologists can complement each other in pancreatic cancer detection, and [member/Lena-Philipp] demonstrated how report-mined negative cases improve AI detection performance. [member/Henkjan-Huisman] spoke on building robust benchmarks for medical imaging AI. [member/Jasper-Twilt] and [member/Anindo-Saha] represented PI-CAI and engaged with industry partners to discuss further benchmarking of commercial AI systems.
+At RSNA 2026 in Chicago, DIAG researchers presented their latest work on AI for prostate and pancreatic cancer. [member/tiago-coelho] presented research on prostate MRI segmentation across global populations and automated image quality assessment, while [member/vilma-bozgo] introduced a framework for monitoring AI performance after clinical deployment. [member/fabian-hoitsma] explored foundation models for lesion reidentification during MRI-guided prostate biopsies. [member/tijmen-de-haas] presented how AI and radiologists can complement each other in pancreatic cancer detection, and [member/lena-philipp] demonstrated how report-mined negative cases improve AI detection performance. [member/henkjan-huisman] spoke on building robust benchmarks for medical imaging AI. Jasper Twilt and [member/anindo-saha] represented PI-CAI and engaged with industry partners to discuss further benchmarking of commercial AI systems.
 
 ## New DIAG members
 We welcomed the following new member in November:
