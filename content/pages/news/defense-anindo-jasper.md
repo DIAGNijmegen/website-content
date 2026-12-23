@@ -5,7 +5,7 @@ description: Anindo Saha and Jasper Twilt defended their PhD theses on AI for pr
 groups: diag
 
 On Monday, [member/anindo-saha] and [Jasper J. Twilt](https://magicnijmegen.nl/people/jasper-twilt) both successfully defended their PhD theses in the Aula of the Radboud University.
-Anindo defended his thesis entitled ['Artificial Intelligence x Prostate Cancer Detection on MRI'](https://repository.ubn.ru.nl/handle/2066/332323), while Jasper defended ['Artificial Intelligence and Biparametric MRI in Prostate Cancer Detection: From Benchmarking to Workflow Strategies'](https://repository.ubn.ru.nl/handle/2066/332320).
+Anindo defended his thesis entitled ['Artificial Intelligence x Prostate Cancer Detection on MRI'](https://repository.ubn.ru.nl/handle/2066/332323), while Jasper defended ['Artificial Intelligence and Biparametric MRI in Prostate Cancer Detection: From Benchmarking to Workflow Strategies'](https://repository.ubn.ru.nl/handle/2066/332321).
 
 Their research was embedded within the European Union Horizon 2020: ProCAncer-I project, a consortium of 20 partners investigating AI systems to support the diagnostic pathway of prostate cancer management in clinical practice. Together, Anindo and Jasper contributed to the PI-CAI study, a large-scale international effort in prostate cancer AI that was recently published in The Lancet Oncology.
 
